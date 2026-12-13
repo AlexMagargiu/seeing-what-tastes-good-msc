@@ -1,0 +1,27 @@
+nohup: ignoring input
+14:57 text qwen2.5-0.5b-contextual-50c-start-layers-9-to-16-seq-last
+  top-3 dims hold 5% of the variance, largest |value| 71
+qwen2.5-0.5b-contextual-50c-start-layers-9-to-16-seq-last-word & 40.4 & 0.89
+15:13 text qwen2.5-7b-contextual-50c-start-layers-10-to-18-seq-last
+  top-3 dims hold 1% of the variance, largest |value| 37
+qwen2.5-7b-contextual-50c-start-layers-10-to-18-seq-last-word & 48.6 & 0.71
+15:44 text qwen2.5-1.5b-contextual-50c-start-layers-10-to-18-seq-last
+  top-3 dims hold 2% of the variance, largest |value| 40
+qwen2.5-1.5b-contextual-50c-start-layers-10-to-18-seq-last-word & 45.3 & 0.80
+16:02 text qwen2.5-3b-contextual-50c-start-layers-13-to-24-seq-last
+  top-3 dims hold 27% of the variance, largest |value| 312
+qwen2.5-3b-contextual-50c-start-layers-13-to-24-seq-last-word & 41.5 & 0.86
+16:25 text qwen2.5-3b-contextual-50-start-layers-13-to-24-seq-last
+  top-3 dims hold 14% of the variance, largest |value| 164
+qwen2.5-3b-contextual-50-start-layers-13-to-24-seq-last-word & 42.2 & 0.84
+16:48 all done. Results:
+  top-3 dims hold 5% of the variance, largest |value| 71
+qwen2.5-0.5b-contextual-50c-start-layers-9-to-16-seq-last-word & 40.4 & 0.89
+  top-3 dims hold 1% of the variance, largest |value| 37
+qwen2.5-7b-contextual-50c-start-layers-10-to-18-seq-last-word & 48.6 & 0.71
+  top-3 dims hold 2% of the variance, largest |value| 40
+qwen2.5-1.5b-contextual-50c-start-layers-10-to-18-seq-last-word & 45.3 & 0.80
+  top-3 dims hold 27% of the variance, largest |value| 312
+qwen2.5-3b-contextual-50c-start-layers-13-to-24-seq-last-word & 41.5 & 0.86
+  top-3 dims hold 14% of the variance, largest |value| 164
+qwen2.5-3b-contextual-50-start-layers-13-to-24-seq-last-word & 42.2 & 0.84

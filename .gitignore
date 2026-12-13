@@ -8,3 +8,10 @@ data/glove
 data/numberbatch
 static/
 tmp/
+
+# MSc team: kept out of git (datasets, licensed audio, big files; zips go in a GitHub release)
+data/
+team_share/
+team_share_update/
+*.zip
+*.tar.gz

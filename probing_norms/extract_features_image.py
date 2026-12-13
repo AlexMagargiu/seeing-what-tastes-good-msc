@@ -130,9 +130,8 @@ class OpenCLIP(nn.Module):
 
 
 class SigLIP(nn.Module):
-    def __init__(self, use_random_weights=False):
+    def __init__(self, use_random_weights=False, model_id="google/siglip-so400m-patch14-224"):
         super(SigLIP, self).__init__()
-        model_id = "google/siglip-so400m-patch14-224"
         model = AutoModel.from_pretrained(model_id).eval()
         self.feature_dim = model.config.vision_config.hidden_size
 
@@ -301,7 +300,7 @@ class VITMAE(nn.Module):
     def __init__(self):
         super(VITMAE, self).__init__()
         model_id = "facebook/vit-mae-large"
-        self.model = ViTMAEModel.from_pretrained(model_id).eval()
+        self.model = ViTMAEModel.from_pretrained(model_id, mask_ratio=0.0).eval()
         self.processor = AutoProcessor.from_pretrained(model_id)
         self.feature_dim = self.model.config.hidden_size
 
@@ -334,9 +333,8 @@ class TimmModel(nn.Module):
 
 
 class DINOV2(nn.Module):
-    def __init__(self):
+    def __init__(self, model_id="facebook/dinov2-large"):
         super(DINOV2, self).__init__()
-        model_id = "facebook/dinov2-large"
         self.model = AutoModel.from_pretrained(model_id).eval()
         self.processor = AutoProcessor.from_pretrained(model_id)
         self.feature_dim = self.model.config.hidden_size
@@ -352,6 +350,63 @@ class DINOV2(nn.Module):
         features = features.last_hidden_state.mean(1)
         return features
         
+
+class AIMV2(nn.Module):
+    """AIMv2 vision encoder (added by our team). Mean of the last-layer tokens."""
+
+    def __init__(self, model_id="apple/aimv2-large-patch14-224"):
+        super(AIMV2, self).__init__()
+        from transformers import AutoImageProcessor, Aimv2VisionModel
+        self.model = Aimv2VisionModel.from_pretrained(model_id).eval()
+        self.processor = AutoImageProcessor.from_pretrained(model_id)
+        self.feature_dim = self.model.config.hidden_size
+
+    def transform(self, x):
+        output = self.processor(images=x, return_tensors="pt")
+        output = output["pixel_values"]
+        output = output.squeeze(0)
+        return output
+
+    def forward(self, x):
+        features = self.model(pixel_values=x)
+        features = features.last_hidden_state.mean(1)
+        return features
+
+
+class VideoStill(nn.Module):
+    """A video model given each image as a still clip (added by our team). Mean of the last-layer tokens."""
+
+    def __init__(self, kind, model_id, resize, crop, num_frames=16):
+        super(VideoStill, self).__init__()
+        if kind == "videomae":
+            from transformers import VideoMAEModel
+            self.model = VideoMAEModel.from_pretrained(model_id).eval()
+        elif kind == "vjepa2":
+            from transformers import VJEPA2Model
+            self.model = VJEPA2Model.from_pretrained(model_id).eval()
+        else:
+            raise ValueError(kind)
+        self.kind = kind
+        self.num_frames = num_frames
+        self.feature_dim = self.model.config.hidden_size
+        self.preprocess = T.Compose([
+            T.Resize(resize, interpolation=T.InterpolationMode.BILINEAR),
+            T.CenterCrop(crop),
+            T.ToTensor(),
+            T.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
+        ])
+
+    def transform(self, x):
+        return self.preprocess(x.convert("RGB"))  # one frame (C, H, W)
+
+    def forward(self, x):
+        clip = x.unsqueeze(1).expand(-1, self.num_frames, -1, -1, -1).contiguous()  # (B, T, C, H, W)
+        if self.kind == "videomae":
+            tokens = self.model(pixel_values=clip).last_hidden_state
+        else:
+            tokens = self.model.get_vision_features(clip)  # encoder only
+        return tokens.mean(1)
+
 
 class DINOV3(nn.Module):
     def __init__(self, variant, tokens):
@@ -416,6 +471,18 @@ FEATURE_EXTRACTORS = {
     "clip-layer--2-patches": partial(CLIP, model_id="openai/clip-vit-large-patch14", tokens="patches", layer=-2),
     "clip-336px": partial(CLIP, model_id="openai/clip-vit-large-patch14-336", tokens="CLS", layer="post-projection"),
     "clip-llava": partial(CLIP, model_id="openai/clip-vit-large-patch14-336", tokens="patches", layer=-2),
+    # Added by our team (December models)
+    "metaclip-h14": partial(CLIP, model_id="facebook/metaclip-h14-fullcc2.5b", tokens="CLS", layer="post-projection"),
+    "siglip2-so400m-224": partial(SigLIP, model_id="google/siglip2-so400m-patch14-224"),
+    "webssl-dino1b": partial(DINOV2, model_id="facebook/webssl-dino1b-full2b-224"),
+    "aimv2-large": AIMV2,
+    "convnext-large-in22k": partial(TimmModel, model_id="convnext_large.fb_in22k"),
+    "dino-v2-small": partial(DINOV2, model_id="facebook/dinov2-small"),
+    "dino-v2-base": partial(DINOV2, model_id="facebook/dinov2-base"),
+    "dino-v2-giant": partial(DINOV2, model_id="facebook/dinov2-giant"),
+    # Added by our team (video models, each image as a still clip)
+    "videomae-large-still": partial(VideoStill, kind="videomae", model_id="MCG-NJU/videomae-large", resize=224, crop=224),
+    "vjepa2-large-still": partial(VideoStill, kind="vjepa2", model_id="facebook/vjepa2-vitl-fpc64-256", resize=292, crop=256),
     # fmt: on
 }
 

@@ -1,0 +1,685 @@
+nohup: ignoring input
+[DL:5.3MiB][#a0cf39 0.9MiB/2.3MiB(40%)][#81662d 720KiB/2.7MiB(25%)][#5036ec 736KiB/2.6MiB(27%)][#cf8b6c 592KiB/2.8MiB(20%)]
+[DL:13MiB][#bc7487 656KiB/689KiB(95%)][#e1ce91 0B/0B][#fc648b 496KiB/599KiB(82%)][#ada94f 0B/0B]
+[DL:14MiB][#1a7954 416KiB/1.5MiB(25%)][#7f7a87 0B/1.9MiB(0%)][#ff4384 0B/0B][#41ab14 0B/0B]
+[DL:16MiB][#41e1e5 608KiB/2.0MiB(28%)][#d3bce0 0B/0B][#ce2539 0B/0B][#337b56 0B/0B]
+[DL:19MiB][#2592a8 704KiB/2.1MiB(32%)][#2db85b 0B/0B][#4b7655 0B/0B][#1e4482 0B/0B]
+[DL:19MiB][#0fb232 0B/608KiB(0%)][#5dbe0e 0B/486KiB(0%)][#4e208d 0B/0B][#87b456 0B/0B]
+[DL:14MiB][#0fb232 16KiB/608KiB(2%)][#5dbe0e 0B/486KiB(0%)][#4e208d 0B/862KiB(0%)][#87b456 0B/849KiB(0%)]
+[DL:12MiB][#4e208d 720KiB/862KiB(83%)][#87b456 656KiB/849KiB(77%)][#46f6ff 0B/0B][#873caa 0B/0B]
+[DL:10MiB][#4e208d 736KiB/862KiB(85%)][#87b456 656KiB/849KiB(77%)][#46f6ff 0B/0.9MiB(0%)][#873caa 0B/0B]
+[DL:3.8MiB][#87b456 784KiB/849KiB(92%)][#46f6ff 80KiB/0.9MiB(8%)][#873caa 0B/1.1MiB(0%)][#06aae3 0B/0B]
+[DL:310KiB][#46f6ff 128KiB/0.9MiB(13%)][#873caa 64KiB/1.1MiB(5%)][#06aae3 0B/1.3MiB(0%)][#7ec736 0B/0B]
+[DL:326KiB][#873caa 1.0MiB/1.1MiB(86%)][#06aae3 720KiB/1.3MiB(52%)][#7ec736 0B/0B][#2d4567 0B/0B]
+[DL:362KiB][#873caa 1.0MiB/1.1MiB(86%)][#06aae3 736KiB/1.3MiB(53%)][#7ec736 0B/2.6MiB(0%)][#2d4567 0B/0B]
+[DL:354KiB][#06aae3 896KiB/1.3MiB(64%)][#7ec736 112KiB/2.6MiB(4%)][#2d4567 0B/0B][#f59a6f 0B/0B]
+[DL:424KiB][#06aae3 912KiB/1.3MiB(66%)][#7ec736 128KiB/2.6MiB(4%)][#2d4567 0B/3.1MiB(0%)][#f59a6f 0B/0B]
+[DL:1.0MiB][#2d4567 3.0MiB/3.1MiB(96%)][#f59a6f 1.3MiB/3.3MiB(39%)][#affb60 0B/0B][#bae7e2 0B/0B]
+[DL:1.0MiB][#2d4567 3.0MiB/3.1MiB(97%)][#f59a6f 1.3MiB/3.3MiB(40%)][#affb60 0B/365KiB(0%)][#bae7e2 0B/0B]
+[DL:0.9MiB][#f59a6f 1.9MiB/3.3MiB(58%)][#a87e68 16KiB/282KiB(5%)][#97957f 0B/240KiB(0%)][#a806fd 0B/0B]
+[DL:1.0MiB][#f59a6f 2.1MiB/3.3MiB(65%)][#a87e68 272KiB/282KiB(96%)][#a806fd 0B/341KiB(0%)][#6ab067 0B/0B]
+[DL:363KiB][#f59a6f 2.4MiB/3.3MiB(73%)][#6ab067 0B/0B][#25cbfd 0B/0B][#4a1326 0B/0B]
+[DL:296KiB][#f59a6f 2.4MiB/3.3MiB(74%)][#6ab067 0B/284KiB(0%)][#25cbfd 0B/429KiB(0%)][#4a1326 0B/0B]
+[DL:203KiB][#f59a6f 2.7MiB/3.3MiB(82%)][#25cbfd 272KiB/429KiB(63%)][#4a1326 0B/414KiB(0%)][#0a5a53 0B/0B]
+[DL:233KiB][#f59a6f 2.8MiB/3.3MiB(87%)][#4a1326 176KiB/414KiB(42%)][#0a5a53 0B/0B][#d9ec11 0B/0B]
+[DL:160KiB][#f59a6f 2.8MiB/3.3MiB(87%)][#4a1326 192KiB/414KiB(46%)][#0a5a53 0B/206KiB(0%)][#d9ec11 0B/0B]
+[DL:201KiB][#f59a6f 3.0MiB/3.3MiB(92%)][#4a1326 400KiB/414KiB(96%)][#d9ec11 0B/0B][#79f350 0B/0B]
+[DL:236KiB][#f59a6f 3.0MiB/3.3MiB(93%)][#4a1326 400KiB/414KiB(96%)][#d9ec11 0B/543KiB(0%)][#79f350 0B/0B]
+[DL:210KiB][#f59a6f 3.0MiB/3.3MiB(93%)][#d9ec11 16KiB/543KiB(2%)][#79f350 0B/0B][#547a82 0B/0B]
+[DL:427KiB][#e7b0c8 0B/0B][#452445 0B/0B][#3bd70b 0B/0B][#e03c3a 0B/0B]
+[DL:2.1MiB][#1b6eac 16KiB/1.5MiB(1%)][#75928f 0B/1.3MiB(0%)][#675f31 0B/2.0MiB(0%)][#3bce7c 0B/0B]
+[DL:3.3MiB][#5ee06c 160KiB/525KiB(30%)][#48c0ac 192KiB/1.0MiB(17%)][#89c163 0B/0B][#d95667 0B/0B]
+[DL:4.9MiB][#684e97 352KiB/819KiB(42%)][#2231d5 0B/1.5MiB(0%)][#130b50 0B/0B][#d22113 0B/0B]
+[DL:6.6MiB][#94ce8e 64KiB/2.3MiB(2%)][#4f770d 0B/1.0MiB(0%)][#b04350 0B/0B][#af3f73 0B/0B]
+[DL:10MiB][#815c3c 16KiB/2.4MiB(0%)][#afbbaf 0B/0B][#e4de3f 0B/0B][#a4e392 0B/0B]
+[DL:13MiB][#fae1c9 0B/0B][#592e87 0B/0B][#23c0b5 0B/0B][#cec822 0B/0B]
+[DL:14MiB][#f73fea 2.2MiB/3.1MiB(71%)][#339b65 1.0MiB/1.9MiB(56%)][#cad053 0B/0B][#1642bc 0B/0B]
+[DL:16MiB][#ef6914 1.2MiB/3.7MiB(33%)][#2ad288 0B/1.2MiB(0%)][#82a573 0B/1.4MiB(0%)][#ceed56 0B/0B]
+[DL:18MiB][#32926e 720KiB/2.5MiB(28%)][#b49a29 0B/0B][#8e6372 0B/0B][#52d386 0B/0B]
+[DL:19MiB][#36713d 1.7MiB/3.5MiB(48%)][#d091eb 896KiB/1.5MiB(56%)][#777278 0B/0B][#3ecf70 0B/0B]
+[DL:20MiB][#0295e2 720KiB/874KiB(82%)][#792cba 816KiB/0.9MiB(84%)][#3f3ba8 256KiB/1.3MiB(19%)][#892e71 0B/0B]
+[DL:22MiB][#8871a6 352KiB/1.4MiB(23%)][#7680dd 0B/0B][#417140 0B/0B][#4fedae 0B/0B]
+[DL:22MiB][#815c49 336KiB/521KiB(64%)][#4640a5 256KiB/618KiB(41%)][#49d1fd 528KiB/702KiB(75%)][#e8919f 0B/0B]
+[DL:20MiB][#386683 512KiB/1.8MiB(26%)][#f80282 448KiB/3.9MiB(10%)][#159375 0B/0B][#9e99d4 0B/0B]
+[DL:20MiB][#460a80 0B/0B][#ee3662 0B/0B][#3652bd 0B/0B][#928ef1 0B/0B]
+[DL:21MiB][#86afdc 0B/0B][#7af783 0B/0B][#649706 0B/0B][#056427 0B/0B]
+[DL:22MiB][#8f0c80 704KiB/1.3MiB(49%)][#4df742 400KiB/1.4MiB(26%)][#7a1a04 0B/0B][#769c35 0B/0B]
+[DL:22MiB][#c0dcb5 400KiB/895KiB(44%)][#ee02de 208KiB/1.3MiB(14%)][#b4a55a 0B/0B][#5b0cc9 0B/0B]
+[DL:24MiB][#cb1028 288KiB/562KiB(51%)][#c3573f 0B/0B][#817d84 0B/0B][#33419b 0B/0B]
+[DL:23MiB][#bd32cd 0B/0B][#b2d14c 0B/0B][#0a4d08 0B/0B][#038bcb 0B/0B]
+[DL:24MiB][#850769 1.0MiB/1.6MiB(61%)][#053e5c 0B/0B][#363a54 0B/0B][#de34f4 0B/0B]
+[DL:23MiB][#08c1f6 2.1MiB/3.3MiB(65%)][#615eda 1.7MiB/3.1MiB(54%)][#10bf4e 0B/0B][#92d51f 0B/0B]
+[DL:23MiB][#45e47e 1.3MiB/1.5MiB(87%)][#19962f 688KiB/894KiB(76%)][#cc42d7 0B/0B][#36b4cf 0B/0B]
+[DL:23MiB][#080184 496KiB/2.2MiB(21%)][#cbfea3 0B/0B][#80bf11 0B/0B][#0cd65c 0B/0B]
+[DL:25MiB][#7efcf8 256KiB/3.8MiB(6%)][#65ca40 48KiB/2.3MiB(1%)][#0e3f7c 0B/0B][#ef4cd8 0B/0B]
+[DL:24MiB][#bb5de7 352KiB/402KiB(87%)][#1ac0ee 0B/0B][#e08401 0B/0B][#5d9212 0B/0B]
+[DL:23MiB][#ffd02d 0B/0B][#167190 0B/0B][#8232f7 0B/0B][#d37eb7 0B/0B]
+[DL:24MiB][#506157 0B/0B][#e7a4d4 240KiB/2.0MiB(11%)][#c3f281 128KiB/3.7MiB(3%)][#9871ba 0B/0B]
+[DL:24MiB][#341be9 1.6MiB/2.0MiB(82%)][#e631c1 288KiB/3.1MiB(8%)][#65e5c1 64KiB/524KiB(12%)][#deba2d 544KiB/885KiB(61%)]
+[DL:25MiB][#fe2945 2.1MiB/2.2MiB(96%)][#adfa71 1.1MiB/1.6MiB(68%)][#f7066f 32KiB/1.6MiB(1%)][#a88ff6 0B/0B]
+[DL:25MiB][#49fb0e 2.7MiB/2.8MiB(95%)][#fa2636 528KiB/3.5MiB(14%)][#c5906a 1.2MiB/2.6MiB(47%)][#f892e7 0B/0B]
+[DL:24MiB][#7f85b7 1.0MiB/2.4MiB(44%)][#79cbc5 32KiB/2.7MiB(1%)][#4fd9a6 0B/0B][#8a7322 0B/0B]
+[DL:26MiB][#e660e0 2.1MiB/3.6MiB(59%)][#ca2010 0B/0B][#e49b8b 128KiB/361KiB(35%)][#ac1f1f 0B/0B]
+[DL:26MiB][#f172d9 528KiB/1.7MiB(29%)][#313028 864KiB/1.7MiB(49%)][#8e0461 0B/0B][#a206e7 0B/0B]
+[DL:26MiB][#9c3165 256KiB/0.9MiB(25%)][#5d293b 0B/3.6MiB(0%)][#46e0dc 0B/0B][#35cc0f 0B/0B]
+[DL:26MiB][#0c9d0e 2.1MiB/2.2MiB(95%)][#195888 0B/0B][#7d9d41 0B/0B][#052e43 0B/0B]
+[DL:24MiB][#62626c 0.9MiB/2.7MiB(34%)][#b2ff4b 432KiB/0.9MiB(45%)][#836762 0B/0B][#42cb46 0B/0B]
+[DL:23MiB][#fc4e37 352KiB/429KiB(81%)][#010b01 0B/0B][#bc1b77 0B/0B][#f97f58 0B/0B]
+[DL:21MiB][#075bcc 464KiB/632KiB(73%)][#54bf4b 528KiB/764KiB(69%)][#278a0c 0B/0B][#a69dc9 0B/0B]
+
+Download Results:
+gid   |stat|avg speed  |path/URI
+======+====+===========+=======================================================
+a0cf39|OK  |   7.6MiB/s|data/audio/clips/bbc/07015117.wav.zip
+81662d|OK  |   3.4MiB/s|data/audio/clips/bbc/07015122.wav.zip
+5036ec|OK  |   3.5MiB/s|data/audio/clips/bbc/07015106.wav.zip
+cf8b6c|OK  |   3.5MiB/s|data/audio/clips/bbc/07045311.wav.zip
+6ac394|OK  |    17MiB/s|data/audio/clips/bbc/07045312.wav.zip
+2d7ef5|OK  |    10MiB/s|data/audio/clips/bbc/07015110.wav.zip
+7774c1|OK  |   7.6MiB/s|data/audio/clips/bbc/07005173.wav.zip
+d14221|OK  |   9.4MiB/s|data/audio/clips/bbc/07015121.wav.zip
+4247ec|OK  |    11MiB/s|data/audio/clips/bbc/07037400.wav.zip
+59f35d|OK  |   5.3MiB/s|data/audio/clips/bbc/07051040.wav.zip
+bc7487|OK  |   6.0MiB/s|data/audio/clips/bbc/07074103.wav.zip
+fc648b|OK  |   6.3MiB/s|data/audio/clips/bbc/07028035.wav.zip
+e1ce91|OK  |   7.2MiB/s|data/audio/clips/bbc/07028036.wav.zip
+3224f9|OK  |    54MiB/s|data/audio/clips/bbc/NHU05018067.wav.zip
+ada94f|OK  |   5.6MiB/s|data/audio/clips/bbc/07028034.wav.zip
+71f5c2|OK  |    11MiB/s|data/audio/clips/bbc/07051025.wav.zip
+a597d7|OK  |    11MiB/s|data/audio/clips/bbc/NHU9708466.wav.zip
+baebfe|OK  |    10MiB/s|data/audio/clips/bbc/NHU9715043.wav.zip
+659780|OK  |   8.1MiB/s|data/audio/clips/bbc/NHU05032032.wav.zip
+447d36|OK  |    12MiB/s|data/audio/clips/bbc/NHU9708614.wav.zip
+e7fc41|OK  |    44MiB/s|data/audio/clips/bbc/NHU05042066.wav.zip
+1a7954|OK  |    13MiB/s|data/audio/clips/bbc/NHU05072152.wav.zip
+7f7a87|OK  |    28MiB/s|data/audio/clips/bbc/NHU05095227.wav.zip
+ff4384|OK  |    15MiB/s|data/audio/clips/bbc/NHU05032039.wav.zip
+e20efa|OK  |    19MiB/s|data/audio/clips/bbc/NHU05042062.wav.zip
+41ab14|OK  |   8.2MiB/s|data/audio/clips/bbc/NHU05104289.wav.zip
+b5d0e9|OK  |    30MiB/s|data/audio/clips/bbc/NHU05095222.wav.zip
+287057|OK  |    20MiB/s|data/audio/clips/bbc/07027124.wav.zip
+71e456|OK  |    17MiB/s|data/audio/clips/bbc/NHU05082188.wav.zip
+d64a2d|OK  |   8.1MiB/s|data/audio/clips/bbc/07027123.wav.zip
+f700a3|OK  |    16MiB/s|data/audio/clips/bbc/NHU05032028.wav.zip
+898317|OK  |    24MiB/s|data/audio/clips/bbc/07027122.wav.zip
+41e1e5|OK  |    19MiB/s|data/audio/clips/bbc/07059085.wav.zip
+ce2539|OK  |    22MiB/s|data/audio/clips/bbc/NHU05095014.wav.zip
+d3bce0|OK  |    18MiB/s|data/audio/clips/bbc/07011120.wav.zip
+337b56|OK  |    18MiB/s|data/audio/clips/bbc/NHU05095010.wav.zip
+d6f9e5|OK  |   8.6MiB/s|data/audio/clips/bbc/07043162.wav.zip
+93ad36|OK  |    14MiB/s|data/audio/clips/bbc/NHU05095009.wav.zip
+b1961b|OK  |    19MiB/s|data/audio/clips/bbc/07005160.wav.zip
+09f241|OK  |    64MiB/s|data/audio/clips/bbc/07002114.wav.zip
+f80ca2|OK  |    18MiB/s|data/audio/clips/bbc/07051196.wav.zip
+97579e|OK  |   1.3MiB/s|data/audio/clips/bbc/07074120.wav.zip
+428bb9|OK  |    22MiB/s|data/audio/clips/bbc/07005047.wav.zip
+17d08b|OK  |    25MiB/s|data/audio/clips/bbc/07074119.wav.zip
+c26bce|OK  |    22MiB/s|data/audio/clips/bbc/07045321.wav.zip
+433b78|OK  |    18MiB/s|data/audio/clips/bbc/NHU05008099.wav.zip
+1c57c6|OK  |    11MiB/s|data/audio/clips/bbc/07011329.wav.zip
+2592a8|OK  |    17MiB/s|data/audio/clips/bbc/07009098.wav.zip
+1e4482|OK  |    41MiB/s|data/audio/clips/bbc/07004231.wav.zip
+2db85b|OK  |    21MiB/s|data/audio/clips/bbc/07011277.wav.zip
+1cc5a2|OK  |    20MiB/s|data/audio/clips/bbc/07067060.wav.zip
+80c3b1|OK  |    18MiB/s|data/audio/clips/bbc/07002106.wav.zip
+4b7655|OK  |    13MiB/s|data/audio/clips/bbc/07024205.wav.zip
+53af7a|OK  |   7.6MiB/s|data/audio/clips/bbc/07067025.wav.zip
+461789|OK  |    33MiB/s|data/audio/clips/bbc/07067019.wav.zip
+55c3b2|OK  |    52MiB/s|data/audio/clips/bbc/07067024.wav.zip
+5aed2c|OK  |    94MiB/s|data/audio/clips/bbc/07019009.wav.zip
+993a88|OK  |    31MiB/s|data/audio/clips/bbc/07019159.wav.zip
+cc00fe|OK  |    12MiB/s|data/audio/clips/bbc/07067029.wav.zip
+5dbe0e|OK  |   283KiB/s|data/audio/clips/bbc/07019112.wav.zip
+0fb232|OK  |   266KiB/s|data/audio/clips/bbc/07019160.wav.zip
+4e208d|OK  |   192KiB/s|data/audio/clips/bbc/07019161.wav.zip
+87b456|OK  |   109KiB/s|data/audio/clips/bbc/07019004.wav.zip
+46f6ff|OK  |   116KiB/s|data/audio/clips/bbc/07019162.wav.zip
+873caa|OK  |   121KiB/s|data/audio/clips/bbc/07019113.wav.zip
+06aae3|OK  |   143KiB/s|data/audio/clips/bbc/07026008.wav.zip
+7ec736|OK  |   423KiB/s|data/audio/clips/bbc/07026004.wav.zip
+2d4567|OK  |   539KiB/s|data/audio/clips/bbc/07026005.wav.zip
+affb60|OK  |   209KiB/s|data/audio/clips/bbc/07001156.wav.zip
+bae7e2|OK  |   426KiB/s|data/audio/clips/bbc/07004267.wav.zip
+350f26|OK  |   1.1MiB/s|data/audio/clips/bbc/07008156.wav.zip
+97957f|OK  |   215KiB/s|data/audio/clips/bbc/07008177.wav.zip
+a87e68|OK  |    70KiB/s|data/audio/clips/bbc/07008176.wav.zip
+a806fd|OK  |   127KiB/s|data/audio/clips/bbc/07008197.wav.zip
+6ab067|OK  |    85KiB/s|data/audio/clips/bbc/07008198.wav.zip
+25cbfd|OK  |    73KiB/s|data/audio/clips/bbc/07008214.wav.zip
+0a5a53|OK  |   122KiB/s|data/audio/clips/bbc/07010015.wav.zip
+4a1326|OK  |    55KiB/s|data/audio/clips/bbc/07008215.wav.zip
+f59a6f|OK  |   145KiB/s|data/audio/clips/bbc/07026006.wav.zip
+d9ec11|OK  |   135KiB/s|data/audio/clips/bbc/07000020.wav.zip
+79f350|OK  |    22MiB/s|data/audio/clips/bbc/07000022.wav.zip
+547a82|OK  |    22MiB/s|data/audio/clips/bbc/07000006.wav.zip
+e03c3a|OK  |    12MiB/s|data/audio/clips/bbc/07000024.wav.zip
+3bd70b|OK  |    16MiB/s|data/audio/clips/bbc/07024220.wav.zip
+452445|OK  |    15MiB/s|data/audio/clips/bbc/07024226.wav.zip
+e7b0c8|OK  |   3.9MiB/s|data/audio/clips/bbc/07000008.wav.zip
+4536bf|OK  |    25MiB/s|data/audio/clips/bbc/07000026.wav.zip
+fb56be|OK  |   6.1MiB/s|data/audio/clips/bbc/07023317.wav.zip
+9fc9a0|OK  |   8.3MiB/s|data/audio/clips/bbc/07023318.wav.zip
+24ca58|OK  |   9.0MiB/s|data/audio/clips/bbc/07023319.wav.zip
+2f4f36|OK  |    52MiB/s|data/audio/clips/bbc/07040192.wav.zip
+4a0fe0|OK  |   9.5MiB/s|data/audio/clips/bbc/07023320.wav.zip
+41ad2b|OK  |    12MiB/s|data/audio/clips/bbc/07023322.wav.zip
+3ed384|OK  |   5.9MiB/s|data/audio/clips/bbc/07005178.wav.zip
+75928f|OK  |    11MiB/s|data/audio/clips/bbc/07040187.wav.zip
+1b6eac|OK  |   6.5MiB/s|data/audio/clips/bbc/07005179.wav.zip
+675f31|OK  |   9.5MiB/s|data/audio/clips/bbc/07023321.wav.zip
+3bce7c|OK  |   9.0MiB/s|data/audio/clips/bbc/07037366.wav.zip
+42d0d0|OK  |   6.9MiB/s|data/audio/clips/bbc/07054106.wav.zip
+fc50e0|OK  |   8.5MiB/s|data/audio/clips/bbc/07022375.wav.zip
+f89e43|OK  |    24MiB/s|data/audio/clips/bbc/NHU05091181.wav.zip
+b5e3a5|OK  |   5.8MiB/s|data/audio/clips/bbc/NHU05029099.wav.zip
+0aa82c|OK  |   5.5MiB/s|data/audio/clips/bbc/NHU05091178.wav.zip
+5ee06c|OK  |   3.0MiB/s|data/audio/clips/bbc/NHU05019178.wav.zip
+48c0ac|OK  |   5.9MiB/s|data/audio/clips/bbc/NHU05028104.wav.zip
+89c163|OK  |   6.6MiB/s|data/audio/clips/bbc/NHU05015022.wav.zip
+d95667|OK  |    13MiB/s|data/audio/clips/bbc/NHU05064230.wav.zip
+cca093|OK  |   5.7MiB/s|data/audio/clips/bbc/NHU05029098.wav.zip
+958804|OK  |   8.1MiB/s|data/audio/clips/bbc/NHU05064237.wav.zip
+ba39e5|OK  |   6.7MiB/s|data/audio/clips/bbc/NHU05015006.wav.zip
+1df522|OK  |    86MiB/s|data/audio/clips/bbc/07022207.wav.zip
+9a74eb|OK  |    35MiB/s|data/audio/clips/bbc/07022212.wav.zip
+16b716|OK  |    10MiB/s|data/audio/clips/bbc/07022198.wav.zip
+2231d5|OK  |    20MiB/s|data/audio/clips/bbc/07022201.wav.zip
+130b50|OK  |   114MiB/s|data/audio/clips/bbc/07022190.wav.zip
+d22113|OK  |    54MiB/s|data/audio/clips/bbc/07011109.wav.zip
+684e97|OK  |   2.1MiB/s|data/audio/clips/bbc/07022195.wav.zip
+03349d|OK  |    23MiB/s|data/audio/clips/bbc/07059076.wav.zip
+375956|OK  |    23MiB/s|data/audio/clips/bbc/07059083.wav.zip
+22d241|OK  |    19MiB/s|data/audio/clips/bbc/07059081.wav.zip
+1be651|OK  |    11MiB/s|data/audio/clips/bbc/07011114.wav.zip
+f2ad9e|OK  |    20MiB/s|data/audio/clips/bbc/07011112.wav.zip
+376e3b|OK  |    31MiB/s|data/audio/clips/bbc/07011113.wav.zip
+82d686|OK  |    26MiB/s|data/audio/clips/bbc/07011115.wav.zip
+dc57bc|OK  |    17MiB/s|data/audio/clips/bbc/07011111.wav.zip
+a6e3dd|OK  |    23MiB/s|data/audio/clips/bbc/07023261.wav.zip
+952180|OK  |   5.6MiB/s|data/audio/clips/bbc/07023257.wav.zip
+a66f06|OK  |    13MiB/s|data/audio/clips/bbc/07059079.wav.zip
+4f770d|OK  |    11MiB/s|data/audio/clips/bbc/NHU05016053.wav.zip
+94ce8e|OK  |    15MiB/s|data/audio/clips/bbc/0009071.wav.zip
+b04350|OK  |    13MiB/s|data/audio/clips/bbc/NHU05083046.wav.zip
+af3f73|OK  |    15MiB/s|data/audio/clips/bbc/NHU05103057.wav.zip
+4c1920|OK  |    31MiB/s|data/audio/clips/bbc/NHU05018129.wav.zip
+965e93|OK  |    15MiB/s|data/audio/clips/bbc/NHU05051234.wav.zip
+219055|OK  |    22MiB/s|data/audio/clips/bbc/NHU05076063.wav.zip
+52ac2f|OK  |    22MiB/s|data/audio/clips/bbc/NHU05080191.wav.zip
+c5bfd9|OK  |    22MiB/s|data/audio/clips/bbc/NHU05104152.wav.zip
+e68fc1|OK  |    10MiB/s|data/audio/clips/bbc/NHU05091097.wav.zip
+f20955|OK  |    12MiB/s|data/audio/clips/bbc/07042129.wav.zip
+0d1a39|OK  |    18MiB/s|data/audio/clips/bbc/NHU05016221.wav.zip
+a5419a|OK  |    30MiB/s|data/audio/clips/bbc/07035006.wav.zip
+afbbaf|OK  |    53MiB/s|data/audio/clips/bbc/07035007.wav.zip
+a4e392|OK  |    29MiB/s|data/audio/clips/bbc/07035002.wav.zip
+815c3c|OK  |    12MiB/s|data/audio/clips/bbc/07035004.wav.zip
+e4de3f|OK  |    17MiB/s|data/audio/clips/bbc/07005161.wav.zip
+9ab420|OK  |    17MiB/s|data/audio/clips/bbc/07005157.wav.zip
+24d478|OK  |   9.4MiB/s|data/audio/clips/bbc/07035005.wav.zip
+f9e273|OK  |   6.8MiB/s|data/audio/clips/bbc/NHU05053167.wav.zip
+301c7a|OK  |   4.4MiB/s|data/audio/clips/bbc/07042136.wav.zip
+d2d6b6|OK  |    13MiB/s|data/audio/clips/bbc/NHU05015229.wav.zip
+23c0b5|OK  |    45MiB/s|data/audio/clips/bbc/NHU05012021.wav.zip
+fae1c9|OK  |    11MiB/s|data/audio/clips/bbc/NHU05098271.wav.zip
+592e87|OK  |   7.8MiB/s|data/audio/clips/bbc/NHU05048039.wav.zip
+348bec|OK  |    16MiB/s|data/audio/clips/bbc/NHU05048035.wav.zip
+cec822|OK  |   8.9MiB/s|data/audio/clips/bbc/NHU05086092.wav.zip
+449a1b|OK  |   6.6MiB/s|data/audio/clips/bbc/NHU05020064.wav.zip
+f73fea|OK  |   5.6MiB/s|data/audio/clips/bbc/NHU05102145.wav.zip
+339b65|OK  |    11MiB/s|data/audio/clips/bbc/NHU05015015.wav.zip
+cad053|OK  |    42MiB/s|data/audio/clips/bbc/NHU05060046.wav.zip
+1642bc|OK  |    20MiB/s|data/audio/clips/bbc/NHU05008157.wav.zip
+5249e5|OK  |    58MiB/s|data/audio/clips/bbc/NHU05046068.wav.zip
+70c2df|OK  |    11MiB/s|data/audio/clips/bbc/NHU05045094.wav.zip
+8f1eac|OK  |    14MiB/s|data/audio/clips/bbc/NHU05021203.wav.zip
+468625|OK  |    11MiB/s|data/audio/clips/bbc/NHU05085051.wav.zip
+ef6914|OK  |   8.2MiB/s|data/audio/clips/bbc/NHU05021120.wav.zip
+82a573|OK  |   4.5MiB/s|data/audio/clips/bbc/07062020.wav.zip
+2ad288|OK  |   2.9MiB/s|data/audio/clips/bbc/NHU05006156.wav.zip
+ceed56|OK  |   9.0MiB/s|data/audio/clips/bbc/NHU9720473.wav.zip
+b50f76|OK  |    15MiB/s|data/audio/clips/bbc/NHU05046054.wav.zip
+4905b6|OK  |    10MiB/s|data/audio/clips/bbc/NHU05098070.wav.zip
+2762f0|OK  |    10MiB/s|data/audio/clips/bbc/NHU05008101.wav.zip
+a9f61a|OK  |    18MiB/s|data/audio/clips/bbc/NHU05099003.wav.zip
+32926e|OK  |    19MiB/s|data/audio/clips/bbc/NHU05079125.wav.zip
+52d386|OK  |    32MiB/s|data/audio/clips/bbc/NHU05090225.wav.zip
+b49a29|OK  |   9.6MiB/s|data/audio/clips/bbc/NHU05008104.wav.zip
+8e6372|OK  |   8.9MiB/s|data/audio/clips/bbc/NHU05010077.wav.zip
+fb55d7|OK  |    27MiB/s|data/audio/clips/bbc/NHU05088002.wav.zip
+932161|OK  |    42MiB/s|data/audio/clips/bbc/NHU05090224.wav.zip
+53ad1c|OK  |    21MiB/s|data/audio/clips/bbc/NHU05010054.wav.zip
+c5dc11|OK  |    21MiB/s|data/audio/clips/bbc/NHU05080265.wav.zip
+d091eb|OK  |    12MiB/s|data/audio/clips/bbc/NHU05013050.wav.zip
+36713d|OK  |    10MiB/s|data/audio/clips/bbc/NHU05088001.wav.zip
+777278|OK  |    15MiB/s|data/audio/clips/bbc/NHU05078057.wav.zip
+3ecf70|OK  |    13MiB/s|data/audio/clips/bbc/NHU05013051.wav.zip
+f26ec1|OK  |    19MiB/s|data/audio/clips/bbc/NHU05074179.wav.zip
+ae6709|OK  |   5.2MiB/s|data/audio/clips/bbc/07032088.wav.zip
+2d0507|OK  |   8.8MiB/s|data/audio/clips/bbc/07011107.wav.zip
+f6fff2|OK  |    14MiB/s|data/audio/clips/bbc/07011106.wav.zip
+1408f5|OK  |   8.2MiB/s|data/audio/clips/bbc/07011108.wav.zip
+d1d035|OK  |    37MiB/s|data/audio/clips/bbc/07032252.wav.zip
+da463b|OK  |   8.5MiB/s|data/audio/clips/bbc/07037578.wav.zip
+9d6eb4|OK  |    54MiB/s|data/audio/clips/bbc/07011105.wav.zip
+1027e9|OK  |   8.9MiB/s|data/audio/clips/bbc/07037356.wav.zip
+0086d3|OK  |   8.3MiB/s|data/audio/clips/bbc/07032250.wav.zip
+792cba|OK  |    12MiB/s|data/audio/clips/bbc/07062044.wav.zip
+0295e2|OK  |   8.6MiB/s|data/audio/clips/bbc/07037549.wav.zip
+3f3ba8|OK  |    36MiB/s|data/audio/clips/bbc/NHU05046024.wav.zip
+882d2c|OK  |    27MiB/s|data/audio/clips/bbc/NHU05020008.wav.zip
+892e71|OK  |    18MiB/s|data/audio/clips/bbc/NHU05008151.wav.zip
+3a64b6|OK  |    13MiB/s|data/audio/clips/bbc/NHU05059064.wav.zip
+835289|OK  |    19MiB/s|data/audio/clips/bbc/07005166.wav.zip
+4f6be4|OK  |    26MiB/s|data/audio/clips/bbc/07074112.wav.zip
+ddc34a|OK  |    40MiB/s|data/audio/clips/bbc/NHU05054160.wav.zip
+a53828|OK  |    24MiB/s|data/audio/clips/bbc/NHU05006057.wav.zip
+db3323|OK  |   9.8MiB/s|data/audio/clips/bbc/NHU05064306.wav.zip
+51980d|OK  |    53MiB/s|data/audio/clips/bbc/NHU05096121.wav.zip
+c7c6dd|OK  |    22MiB/s|data/audio/clips/bbc/NHU05053122.wav.zip
+7d893e|OK  |    21MiB/s|data/audio/clips/bbc/NHU05096133.wav.zip
+e2da21|OK  |    12MiB/s|data/audio/clips/bbc/NHU05096124.wav.zip
+82988d|OK  |    56MiB/s|data/audio/clips/bbc/NHU05096134.wav.zip
+8871a6|OK  |    12MiB/s|data/audio/clips/bbc/NHU05096120.wav.zip
+417140|OK  |    54MiB/s|data/audio/clips/bbc/NHU05096127.wav.zip
+7680dd|OK  |    10MiB/s|data/audio/clips/bbc/NHU05096119.wav.zip
+4fedae|OK  |    45MiB/s|data/audio/clips/bbc/NHU05016054.wav.zip
+48d694|OK  |    36MiB/s|data/audio/clips/bbc/NHU05096129.wav.zip
+4bbbac|OK  |    45MiB/s|data/audio/clips/bbc/NHU05096126.wav.zip
+3b6292|OK  |    56MiB/s|data/audio/clips/bbc/07045154.wav.zip
+981d89|OK  |   8.0MiB/s|data/audio/clips/bbc/07043289.wav.zip
+2fc2ce|OK  |    11MiB/s|data/audio/clips/bbc/07045155.wav.zip
+6a272e|OK  |    58MiB/s|data/audio/clips/bbc/07043296.wav.zip
+f3a3a2|OK  |   6.9MiB/s|data/audio/clips/bbc/07027156.wav.zip
+31b588|OK  |    16MiB/s|data/audio/clips/bbc/07043299.wav.zip
+e091d5|OK  |   4.5MiB/s|data/audio/clips/bbc/07043294.wav.zip
+2a3fd3|OK  |    23MiB/s|data/audio/clips/bbc/07027235.wav.zip
+f8acff|OK  |    27MiB/s|data/audio/clips/bbc/07030095.wav.zip
+b3f0af|OK  |    57MiB/s|data/audio/clips/bbc/07043282.wav.zip
+5a232c|OK  |    45MiB/s|data/audio/clips/bbc/07043105.wav.zip
+5fe84f|OK  |   6.0MiB/s|data/audio/clips/bbc/07027176.wav.zip
+a323c4|OK  |   6.2MiB/s|data/audio/clips/bbc/07043284.wav.zip
+49d1fd|OK  |    10MiB/s|data/audio/clips/bbc/07023237.wav.zip
+815c49|OK  |   6.9MiB/s|data/audio/clips/bbc/07019169.wav.zip
+4640a5|OK  |   9.5MiB/s|data/audio/clips/bbc/07023265.wav.zip
+19a840|OK  |    35MiB/s|data/audio/clips/bbc/07024178.wav.zip
+e8919f|OK  |    11MiB/s|data/audio/clips/bbc/07026142.wav.zip
+0aa955|OK  |   6.6MiB/s|data/audio/clips/bbc/07024179.wav.zip
+fd0667|OK  |   5.6MiB/s|data/audio/clips/bbc/07016250.wav.zip
+fd95b9|OK  |   6.0MiB/s|data/audio/clips/bbc/07024180.wav.zip
+ead942|OK  |   7.7MiB/s|data/audio/clips/bbc/07016252.wav.zip
+b09087|OK  |   8.7MiB/s|data/audio/clips/bbc/07042198.wav.zip
+aa0643|OK  |   7.8MiB/s|data/audio/clips/bbc/07016251.wav.zip
+c57ae9|OK  |   9.0MiB/s|data/audio/clips/bbc/07024169.wav.zip
+06337f|OK  |    10MiB/s|data/audio/clips/bbc/07024150.wav.zip
+52e535|OK  |   8.0MiB/s|data/audio/clips/bbc/07050147.wav.zip
+091834|OK  |   9.2MiB/s|data/audio/clips/bbc/NHU05016238.wav.zip
+5881c9|OK  |    18MiB/s|data/audio/clips/bbc/NHU05016239.wav.zip
+386683|OK  |    13MiB/s|data/audio/clips/bbc/NHU05016237.wav.zip
+f80282|OK  |    21MiB/s|data/audio/clips/bbc/NHU05102125.wav.zip
+9e99d4|OK  |    10MiB/s|data/audio/clips/bbc/07038291.wav.zip
+159375|OK  |    23MiB/s|data/audio/clips/bbc/NHU05064166.wav.zip
+601835|OK  |   9.8MiB/s|data/audio/clips/bbc/07045179.wav.zip
+453208|OK  |    19MiB/s|data/audio/clips/bbc/07027206.wav.zip
+54d563|OK  |   9.8MiB/s|data/audio/clips/bbc/07042254.wav.zip
+1d024f|OK  |    27MiB/s|data/audio/clips/bbc/07002077.wav.zip
+b51038|OK  |   5.3MiB/s|data/audio/clips/bbc/07045183.wav.zip
+3e2275|OK  |   5.5MiB/s|data/audio/clips/bbc/07045182.wav.zip
+f3fa6b|OK  |   5.6MiB/s|data/audio/clips/bbc/07045180.wav.zip
+7fa0cb|OK  |   4.4MiB/s|data/audio/clips/bbc/07045185.wav.zip
+b6c242|OK  |    61MiB/s|data/audio/clips/bbc/07045176.wav.zip
+7d66a1|OK  |   6.8MiB/s|data/audio/clips/bbc/07045186.wav.zip
+793f8d|OK  |    25MiB/s|data/audio/clips/bbc/07045187.wav.zip
+180001|OK  |   4.4MiB/s|data/audio/clips/bbc/07045184.wav.zip
+ee3662|OK  |    50MiB/s|data/audio/clips/bbc/07033110.wav.zip
+460a80|OK  |   5.4MiB/s|data/audio/clips/bbc/07045172.wav.zip
+928ef1|OK  |    12MiB/s|data/audio/clips/bbc/07033109.wav.zip
+3652bd|OK  |   7.6MiB/s|data/audio/clips/bbc/07072015.wav.zip
+05243b|OK  |    37MiB/s|data/audio/clips/bbc/NHU05083152.wav.zip
+beda66|OK  |    12MiB/s|data/audio/clips/bbc/07045302.wav.zip
+063fdc|OK  |    15MiB/s|data/audio/clips/bbc/NHU05040135.wav.zip
+ab18c2|OK  |    17MiB/s|data/audio/clips/bbc/NHU05098013.wav.zip
+a6ae96|OK  |   7.5MiB/s|data/audio/clips/bbc/07038132.wav.zip
+5e3a48|OK  |    16MiB/s|data/audio/clips/bbc/NHU05091113.wav.zip
+314091|OK  |    21MiB/s|data/audio/clips/bbc/07027125.wav.zip
+aa7be9|OK  |    43MiB/s|data/audio/clips/bbc/07026143.wav.zip
+e28136|OK  |    11MiB/s|data/audio/clips/bbc/07002092.wav.zip
+ef574c|OK  |    22MiB/s|data/audio/clips/bbc/07067041.wav.zip
+9ee651|OK  |   6.5MiB/s|data/audio/clips/bbc/07027126.wav.zip
+14d3fa|OK  |    40MiB/s|data/audio/clips/bbc/NHU05049003.wav.zip
+7af783|OK  |    24MiB/s|data/audio/clips/bbc/NHU05019002.wav.zip
+86afdc|OK  |    12MiB/s|data/audio/clips/bbc/NHU05049001.wav.zip
+649706|OK  |    21MiB/s|data/audio/clips/bbc/NHU05098049.wav.zip
+056427|OK  |    19MiB/s|data/audio/clips/bbc/NHU05102114.wav.zip
+9e4a01|OK  |    35MiB/s|data/audio/clips/bbc/NHU05076117.wav.zip
+b81291|OK  |    20MiB/s|data/audio/clips/bbc/NHU05021047.wav.zip
+cde3bd|OK  |    28MiB/s|data/audio/clips/bbc/NHU05082121.wav.zip
+00ef08|OK  |    10MiB/s|data/audio/clips/bbc/NHU05089190.wav.zip
+994a84|OK  |   7.5MiB/s|data/audio/clips/bbc/07038300.wav.zip
+69854d|OK  |   8.8MiB/s|data/audio/clips/bbc/07038297.wav.zip
+76c284|OK  |   8.4MiB/s|data/audio/clips/bbc/07038298.wav.zip
+1de9d3|OK  |   8.8MiB/s|data/audio/clips/bbc/07038304.wav.zip
+8f0c80|OK  |    13MiB/s|data/audio/clips/bbc/07038303.wav.zip
+4df742|OK  |    20MiB/s|data/audio/clips/bbc/07038305.wav.zip
+fffd4a|OK  |    12MiB/s|data/audio/clips/bbc/07027158.wav.zip
+7a1a04|OK  |    13MiB/s|data/audio/clips/bbc/07038302.wav.zip
+4a914c|OK  |    19MiB/s|data/audio/clips/bbc/07014073.wav.zip
+769c35|OK  |    13MiB/s|data/audio/clips/bbc/07038301.wav.zip
+f564a1|OK  |    10MiB/s|data/audio/clips/bbc/07043189.wav.zip
+5bb315|OK  |   8.6MiB/s|data/audio/clips/bbc/07010128.wav.zip
+c83e37|OK  |    12MiB/s|data/audio/clips/bbc/07014072.wav.zip
+0e9aed|OK  |    11MiB/s|data/audio/clips/bbc/07043192.wav.zip
+b674a1|OK  |    29MiB/s|data/audio/clips/bbc/07043191.wav.zip
+4ce930|OK  |    29MiB/s|data/audio/clips/bbc/07034209.wav.zip
+3c29c9|OK  |   8.9MiB/s|data/audio/clips/bbc/07043188.wav.zip
+ba1b77|OK  |    20MiB/s|data/audio/clips/bbc/07043187.wav.zip
+cab3d0|OK  |    42MiB/s|data/audio/clips/bbc/NHU05021154.wav.zip
+c0dcb5|OK  |    10MiB/s|data/audio/clips/bbc/NHU9716421.wav.zip
+ee02de|OK  |    11MiB/s|data/audio/clips/bbc/NHU05084151.wav.zip
+b4a55a|OK  |    15MiB/s|data/audio/clips/bbc/NHU05084162.wav.zip
+5b0cc9|OK  |    13MiB/s|data/audio/clips/bbc/NHU05084161.wav.zip
+0fd189|OK  |    13MiB/s|data/audio/clips/bbc/NHU05084153.wav.zip
+0c51d1|OK  |    22MiB/s|data/audio/clips/bbc/07072125.wav.zip
+dfb2d5|OK  |    16MiB/s|data/audio/clips/bbc/NHU05084155.wav.zip
+634a40|OK  |    30MiB/s|data/audio/clips/bbc/NHU9327516.wav.zip
+ea3918|OK  |    29MiB/s|data/audio/clips/bbc/NHU05026158.wav.zip
+1e0933|OK  |    14MiB/s|data/audio/clips/bbc/NHU05095217.wav.zip
+56d0eb|OK  |    27MiB/s|data/audio/clips/bbc/NHU05082250.wav.zip
+812646|OK  |    14MiB/s|data/audio/clips/bbc/NHU05078054.wav.zip
+7354f9|OK  |    17MiB/s|data/audio/clips/bbc/07045129.wav.zip
+2caf1a|OK  |    13MiB/s|data/audio/clips/bbc/NHU05095212.wav.zip
+05b734|OK  |    28MiB/s|data/audio/clips/bbc/NHU05095200.wav.zip
+61a529|OK  |    50MiB/s|data/audio/clips/bbc/07045131.wav.zip
+b1c1d5|OK  |   6.4MiB/s|data/audio/clips/bbc/07045130.wav.zip
+cb1028|OK  |   7.9MiB/s|data/audio/clips/bbc/07045111.wav.zip
+c3573f|OK  |    19MiB/s|data/audio/clips/bbc/07045104.wav.zip
+817d84|OK  |    11MiB/s|data/audio/clips/bbc/07045109.wav.zip
+6a66ec|OK  |    29MiB/s|data/audio/clips/bbc/07045107.wav.zip
+33419b|OK  |   7.9MiB/s|data/audio/clips/bbc/07045105.wav.zip
+24b26a|OK  |    13MiB/s|data/audio/clips/bbc/07045102.wav.zip
+71341e|OK  |    51MiB/s|data/audio/clips/bbc/NHU05008003.wav.zip
+339210|OK  |    16MiB/s|data/audio/clips/bbc/NHU05011164.wav.zip
+5543e0|OK  |    13MiB/s|data/audio/clips/bbc/NHU05008004.wav.zip
+61ad59|OK  |    20MiB/s|data/audio/clips/bbc/NHU05011192.wav.zip
+492978|OK  |   7.1MiB/s|data/audio/clips/bbc/07005151.wav.zip
+f6bf9d|OK  |    13MiB/s|data/audio/clips/bbc/07074115.wav.zip
+5cbbae|OK  |   9.3MiB/s|data/audio/clips/bbc/07005150.wav.zip
+ec60e7|OK  |    27MiB/s|data/audio/clips/bbc/07042209.wav.zip
+d1f82b|OK  |    13MiB/s|data/audio/clips/bbc/NHU05098231.wav.zip
+b2d14c|OK  |    55MiB/s|data/audio/clips/bbc/NHU05080197.wav.zip
+fc4859|OK  |    26MiB/s|data/audio/clips/bbc/NHU05017016.wav.zip
+bd32cd|OK  |    13MiB/s|data/audio/clips/bbc/07042208.wav.zip
+038bcb|OK  |   6.8MiB/s|data/audio/clips/bbc/NHU05017031.wav.zip
+0a4d08|OK  |    21MiB/s|data/audio/clips/bbc/NHU05085238.wav.zip
+21d34c|OK  |    12MiB/s|data/audio/clips/bbc/NHU05065125.wav.zip
+ed0f66|OK  |    24MiB/s|data/audio/clips/bbc/NHU05017027.wav.zip
+b599a6|OK  |   9.0MiB/s|data/audio/clips/bbc/NHU05017034.wav.zip
+8990cc|OK  |   9.8MiB/s|data/audio/clips/bbc/NHU05017021.wav.zip
+b55071|OK  |    18MiB/s|data/audio/clips/bbc/NHU05017045.wav.zip
+0f9235|OK  |    20MiB/s|data/audio/clips/bbc/NHU05009118.wav.zip
+a43672|OK  |    50MiB/s|data/audio/clips/bbc/07040110.wav.zip
+6018ed|OK  |    16MiB/s|data/audio/clips/bbc/NHU05010117.wav.zip
+a94021|OK  |    20MiB/s|data/audio/clips/bbc/NHU05017042.wav.zip
+850769|OK  |    13MiB/s|data/audio/clips/bbc/07042055.wav.zip
+053e5c|OK  |    12MiB/s|data/audio/clips/bbc/07042058.wav.zip
+363a54|OK  |   8.7MiB/s|data/audio/clips/bbc/NHU05012091.wav.zip
+de34f4|OK  |    18MiB/s|data/audio/clips/bbc/NHU05012087.wav.zip
+c592e5|OK  |    23MiB/s|data/audio/clips/bbc/NHU05012078.wav.zip
+10ae69|OK  |    25MiB/s|data/audio/clips/bbc/NHU05012086.wav.zip
+6760e1|OK  |    18MiB/s|data/audio/clips/bbc/NHU05012079.wav.zip
+3ede03|OK  |    12MiB/s|data/audio/clips/bbc/NHU05012073.wav.zip
+118f41|OK  |    12MiB/s|data/audio/clips/bbc/NHU05012075.wav.zip
+d23541|OK  |    28MiB/s|data/audio/clips/bbc/NHU05102220.wav.zip
+f73da0|OK  |    14MiB/s|data/audio/clips/bbc/NHU05095148.wav.zip
+951217|OK  |    14MiB/s|data/audio/clips/bbc/NHU05011052.wav.zip
+706707|OK  |    15MiB/s|data/audio/clips/bbc/NHU05011053.wav.zip
+03a154|OK  |    31MiB/s|data/audio/clips/bbc/NHU05100210.wav.zip
+ba9599|OK  |    44MiB/s|data/audio/clips/bbc/NHU05095141.wav.zip
+615eda|OK  |    34MiB/s|data/audio/clips/bbc/NHU05100207.wav.zip
+08c1f6|OK  |    24MiB/s|data/audio/clips/bbc/NHU05045099.wav.zip
+10bf4e|OK  |   5.1MiB/s|data/audio/clips/bbc/07070067.wav.zip
+92d51f|OK  |   5.1MiB/s|data/audio/clips/bbc/07070077.wav.zip
+09b662|OK  |   4.4MiB/s|data/audio/clips/bbc/07070120.wav.zip
+d27c74|OK  |    38MiB/s|data/audio/clips/bbc/07070114.wav.zip
+587c9f|OK  |   4.6MiB/s|data/audio/clips/bbc/07070065.wav.zip
+e1f0dc|OK  |   6.1MiB/s|data/audio/clips/bbc/07070073.wav.zip
+456868|OK  |   6.3MiB/s|data/audio/clips/bbc/07070104.wav.zip
+5e8677|OK  |   9.1MiB/s|data/audio/clips/bbc/07070108.wav.zip
+f57cea|OK  |   5.9MiB/s|data/audio/clips/bbc/07070101.wav.zip
+42941d|OK  |    19MiB/s|data/audio/clips/bbc/07070058.wav.zip
+f98838|OK  |    43MiB/s|data/audio/clips/bbc/07030071.wav.zip
+260e11|OK  |   7.6MiB/s|data/audio/clips/bbc/07030072.wav.zip
+37c72c|OK  |   8.2MiB/s|data/audio/clips/bbc/07030067.wav.zip
+8c7524|OK  |   7.9MiB/s|data/audio/clips/bbc/07042303.wav.zip
+12ac0b|OK  |    11MiB/s|data/audio/clips/bbc/07037498.wav.zip
+105789|OK  |    11MiB/s|data/audio/clips/bbc/07046112.wav.zip
+45e47e|OK  |    13MiB/s|data/audio/clips/bbc/NHU05019086.wav.zip
+19962f|OK  |   8.3MiB/s|data/audio/clips/bbc/07046110.wav.zip
+36b4cf|OK  |    11MiB/s|data/audio/clips/bbc/07046111.wav.zip
+cc42d7|OK  |    10MiB/s|data/audio/clips/bbc/07046113.wav.zip
+291067|OK  |    14MiB/s|data/audio/clips/bbc/07015077.wav.zip
+0a50d4|OK  |    11MiB/s|data/audio/clips/bbc/07015095.wav.zip
+ec9b41|OK  |    13MiB/s|data/audio/clips/bbc/07024229.wav.zip
+5f6224|OK  |    11MiB/s|data/audio/clips/bbc/07015094.wav.zip
+deab51|OK  |    26MiB/s|data/audio/clips/bbc/07058149.wav.zip
+b2de2c|OK  |    13MiB/s|data/audio/clips/bbc/07015093.wav.zip
+63165e|OK  |    21MiB/s|data/audio/clips/bbc/07024232.wav.zip
+3ec579|OK  |    17MiB/s|data/audio/clips/bbc/07015089.wav.zip
+ce49b1|OK  |    20MiB/s|data/audio/clips/bbc/07024234.wav.zip
+cbc6f2|OK  |    64MiB/s|data/audio/clips/bbc/07017106.wav.zip
+cbfea3|OK  |   5.3MiB/s|data/audio/clips/bbc/07017107.wav.zip
+80bf11|OK  |   7.2MiB/s|data/audio/clips/bbc/07017108.wav.zip
+0cd65c|OK  |   5.7MiB/s|data/audio/clips/bbc/07017109.wav.zip
+0564ff|OK  |       0B/s|data/audio/clips/bbc/07000020.wav.zip
+a0ddf0|OK  |       0B/s|data/audio/clips/bbc/07000022.wav.zip
+080184|OK  |   6.2MiB/s|data/audio/clips/bbc/07015087.wav.zip
+09699c|OK  |    36MiB/s|data/audio/clips/bbc/07017090.wav.zip
+74539f|OK  |    10MiB/s|data/audio/clips/bbc/07017087.wav.zip
+b7dac1|OK  |    23MiB/s|data/audio/clips/bbc/NHU05083160.wav.zip
+a00a99|OK  |    11MiB/s|data/audio/clips/bbc/07017129.wav.zip
+57106a|OK  |    58MiB/s|data/audio/clips/bbc/07041079.wav.zip
+2b4e00|OK  |    45MiB/s|data/audio/clips/bbc/07004237.wav.zip
+c43fdd|OK  |   9.0MiB/s|data/audio/clips/bbc/07020139.wav.zip
+4db502|OK  |    23MiB/s|data/audio/clips/bbc/07034081.wav.zip
+5bdb8e|OK  |    22MiB/s|data/audio/clips/bbc/07037435.wav.zip
+fff579|OK  |    57MiB/s|data/audio/clips/bbc/NHU05085150.wav.zip
+65ca40|OK  |    17MiB/s|data/audio/clips/bbc/NHU05085151.wav.zip
+7efcf8|OK  |    19MiB/s|data/audio/clips/bbc/07020142.wav.zip
+26a97f|OK  |    35MiB/s|data/audio/clips/bbc/07019053.wav.zip
+0e3f7c|OK  |    17MiB/s|data/audio/clips/bbc/NHU05085154.wav.zip
+ef4cd8|OK  |    15MiB/s|data/audio/clips/bbc/NHU05046029.wav.zip
+84ba5b|OK  |    19MiB/s|data/audio/clips/bbc/07019054.wav.zip
+5fd72e|OK  |   4.8MiB/s|data/audio/clips/bbc/07027168.wav.zip
+df99ab|OK  |   5.5MiB/s|data/audio/clips/bbc/07027172.wav.zip
+c2feee|OK  |   8.4MiB/s|data/audio/clips/bbc/07027164.wav.zip
+17408d|OK  |   4.7MiB/s|data/audio/clips/bbc/07027178.wav.zip
+bace54|OK  |    12MiB/s|data/audio/clips/bbc/07027173.wav.zip
+f89c66|OK  |   8.5MiB/s|data/audio/clips/bbc/07027165.wav.zip
+95ed3a|OK  |   4.3MiB/s|data/audio/clips/bbc/07043286.wav.zip
+28ac3e|OK  |   5.6MiB/s|data/audio/clips/bbc/07010122.wav.zip
+bb5de7|OK  |   7.1MiB/s|data/audio/clips/bbc/07010126.wav.zip
+e08401|OK  |    12MiB/s|data/audio/clips/bbc/07043184.wav.zip
+5d9212|OK  |    22MiB/s|data/audio/clips/bbc/07043181.wav.zip
+1ac0ee|OK  |   7.0MiB/s|data/audio/clips/bbc/07010130.wav.zip
+592634|OK  |   9.1MiB/s|data/audio/clips/bbc/07043180.wav.zip
+7f5d9b|OK  |    11MiB/s|data/audio/clips/bbc/07043183.wav.zip
+1a0a5c|OK  |   9.7MiB/s|data/audio/clips/bbc/07043182.wav.zip
+549239|OK  |   9.5MiB/s|data/audio/clips/bbc/07043179.wav.zip
+126697|OK  |   5.0MiB/s|data/audio/clips/bbc/07035010.wav.zip
+9fc589|OK  |   9.7MiB/s|data/audio/clips/bbc/07035029.wav.zip
+422122|OK  |    26MiB/s|data/audio/clips/bbc/07035028.wav.zip
+e40b24|OK  |    15MiB/s|data/audio/clips/bbc/07035014.wav.zip
+a70a5f|OK  |    12MiB/s|data/audio/clips/bbc/07035015.wav.zip
+62053f|OK  |    14MiB/s|data/audio/clips/bbc/07035018.wav.zip
+e94d78|OK  |    19MiB/s|data/audio/clips/bbc/07035011.wav.zip
+ffd02d|OK  |    18MiB/s|data/audio/clips/bbc/07035032.wav.zip
+d37eb7|OK  |   7.6MiB/s|data/audio/clips/bbc/NHU9708426.wav.zip
+167190|OK  |    14MiB/s|data/audio/clips/bbc/07035031.wav.zip
+8232f7|OK  |    17MiB/s|data/audio/clips/bbc/07035017.wav.zip
+13718c|OK  |    20MiB/s|data/audio/clips/bbc/NHU9707921.wav.zip
+375dd6|OK  |    19MiB/s|data/audio/clips/bbc/NHU05018181.wav.zip
+dcb7a1|OK  |    20MiB/s|data/audio/clips/bbc/NHU05009052.wav.zip
+dec277|OK  |    13MiB/s|data/audio/clips/bbc/NHU05102043.wav.zip
+b7d195|OK  |    21MiB/s|data/audio/clips/bbc/NHU05082151.wav.zip
+5959ec|OK  |   6.2MiB/s|data/audio/clips/bbc/07043103.wav.zip
+44c01f|OK  |    23MiB/s|data/audio/clips/bbc/NHU05010081.wav.zip
+fbf954|OK  |   8.1MiB/s|data/audio/clips/bbc/07026148.wav.zip
+8f22e0|OK  |    45MiB/s|data/audio/clips/bbc/07039128.wav.zip
+e7a4d4|OK  |    22MiB/s|data/audio/clips/bbc/07039140.wav.zip
+c3f281|OK  |    22MiB/s|data/audio/clips/bbc/07039134.wav.zip
+506157|OK  |    10MiB/s|data/audio/clips/bbc/07026147.wav.zip
+9871ba|OK  |    19MiB/s|data/audio/clips/bbc/07039139.wav.zip
+637cbe|OK  |   9.0MiB/s|data/audio/clips/bbc/07018080.wav.zip
+7d6859|OK  |    20MiB/s|data/audio/clips/bbc/07039141.wav.zip
+14139b|OK  |    12MiB/s|data/audio/clips/bbc/07018097.wav.zip
+053b2a|OK  |    58MiB/s|data/audio/clips/bbc/07018090.wav.zip
+77e77b|OK  |    12MiB/s|data/audio/clips/bbc/07005075.wav.zip
+83f2f6|OK  |    24MiB/s|data/audio/clips/bbc/07018129.wav.zip
+f5c08b|OK  |    47MiB/s|data/audio/clips/bbc/07071055.wav.zip
+ac36b2|OK  |    13MiB/s|data/audio/clips/bbc/07018098.wav.zip
+c47a08|OK  |    33MiB/s|data/audio/clips/bbc/07018091.wav.zip
+341be9|OK  |    13MiB/s|data/audio/clips/bbc/07038019.wav.zip
+deba2d|OK  |    20MiB/s|data/audio/clips/bbc/07021109.wav.zip
+65e5c1|OK  |   7.0MiB/s|data/audio/clips/bbc/07021107.wav.zip
+e631c1|OK  |    22MiB/s|data/audio/clips/bbc/07071057.wav.zip
+f1a0f3|OK  |    15MiB/s|data/audio/clips/bbc/07021110.wav.zip
+2888a9|OK  |    15MiB/s|data/audio/clips/bbc/NHU9709161.wav.zip
+b364ff|OK  |    17MiB/s|data/audio/clips/bbc/NHU05076131.wav.zip
+653b88|OK  |    14MiB/s|data/audio/clips/bbc/NHU9709176.wav.zip
+865e6c|OK  |    33MiB/s|data/audio/clips/bbc/NHU9709165.wav.zip
+319c38|OK  |    33MiB/s|data/audio/clips/bbc/NHU05037022.wav.zip
+911981|OK  |    19MiB/s|data/audio/clips/bbc/NHU9709169.wav.zip
+87b7ec|OK  |    16MiB/s|data/audio/clips/bbc/07007058.wav.zip
+fcd4be|OK  |    19MiB/s|data/audio/clips/bbc/NHU05104155.wav.zip
+315346|OK  |    33MiB/s|data/audio/clips/bbc/07054060.wav.zip
+fe2945|OK  |    15MiB/s|data/audio/clips/bbc/07054102.wav.zip
+adfa71|OK  |    15MiB/s|data/audio/clips/bbc/07043348.wav.zip
+f7066f|OK  |    11MiB/s|data/audio/clips/bbc/07034076.wav.zip
+a88ff6|OK  |    38MiB/s|data/audio/clips/bbc/07034085.wav.zip
+b62c79|OK  |    42MiB/s|data/audio/clips/bbc/07036020.wav.zip
+b14f3f|OK  |    25MiB/s|data/audio/clips/bbc/NHU05025045.wav.zip
+6b0420|OK  |    21MiB/s|data/audio/clips/bbc/07034080.wav.zip
+f3ac80|OK  |    17MiB/s|data/audio/clips/bbc/07036019.wav.zip
+202aec|OK  |    11MiB/s|data/audio/clips/bbc/NHU05102103.wav.zip
+3d2836|OK  |    23MiB/s|data/audio/clips/bbc/NHU05025041.wav.zip
+49fb0e|OK  |    13MiB/s|data/audio/clips/bbc/NHU05085270.wav.zip
+c5906a|OK  |    11MiB/s|data/audio/clips/bbc/07001098.wav.zip
+fa2636|OK  |    13MiB/s|data/audio/clips/bbc/NHU05053169.wav.zip
+f892e7|OK  |    16MiB/s|data/audio/clips/bbc/07001094.wav.zip
+8edff2|OK  |   7.1MiB/s|data/audio/clips/bbc/07044083.wav.zip
+1d977b|OK  |    22MiB/s|data/audio/clips/bbc/07022498.wav.zip
+6b6fd6|OK  |    14MiB/s|data/audio/clips/bbc/07042288.wav.zip
+4a8f8d|OK  |    42MiB/s|data/audio/clips/bbc/07067039.wav.zip
+2d6487|OK  |    12MiB/s|data/audio/clips/bbc/NHU05083155.wav.zip
+2ff79e|OK  |   9.5MiB/s|data/audio/clips/bbc/07042258.wav.zip
+7f85b7|OK  |   6.9MiB/s|data/audio/clips/bbc/NHU05076182.wav.zip
+79cbc5|OK  |    11MiB/s|data/audio/clips/bbc/NHU05014183.wav.zip
+8a7322|OK  |    32MiB/s|data/audio/clips/bbc/07036133.wav.zip
+4fd9a6|OK  |    19MiB/s|data/audio/clips/bbc/NHU05098036.wav.zip
+2addac|OK  |    89MiB/s|data/audio/clips/bbc/07036114.wav.zip
+b3b9c1|OK  |    25MiB/s|data/audio/clips/bbc/07036115.wav.zip
+cd6cfa|OK  |    13MiB/s|data/audio/clips/bbc/07050071.wav.zip
+5e3292|OK  |    16MiB/s|data/audio/clips/bbc/07058097.wav.zip
+9428c9|OK  |    21MiB/s|data/audio/clips/bbc/07014043.wav.zip
+9a2e96|OK  |    29MiB/s|data/audio/clips/bbc/NHU05005003.wav.zip
+aba84c|OK  |   7.4MiB/s|data/audio/clips/bbc/07032178.wav.zip
+c737c7|OK  |    24MiB/s|data/audio/clips/bbc/07028135.wav.zip
+e660e0|OK  |    17MiB/s|data/audio/clips/bbc/07002327.wav.zip
+e49b8b|OK  |   5.5MiB/s|data/audio/clips/bbc/07057064.wav.zip
+ca2010|OK  |   8.2MiB/s|data/audio/clips/bbc/07032177.wav.zip
+ac1f1f|OK  |   8.8MiB/s|data/audio/clips/bbc/07057062.wav.zip
+d40e73|OK  |    22MiB/s|data/audio/clips/bbc/07057061.wav.zip
+9ba262|OK  |   5.5MiB/s|data/audio/clips/bbc/07057063.wav.zip
+71755d|OK  |   8.0MiB/s|data/audio/clips/bbc/07022332.wav.zip
+1b0cb6|OK  |    16MiB/s|data/audio/clips/bbc/07024197.wav.zip
+fac570|OK  |    12MiB/s|data/audio/clips/bbc/07022334.wav.zip
+327ac5|OK  |   7.5MiB/s|data/audio/clips/bbc/07024198.wav.zip
+affb6c|OK  |    11MiB/s|data/audio/clips/bbc/07058031.wav.zip
+c0f0aa|OK  |    12MiB/s|data/audio/clips/bbc/07022333.wav.zip
+1dd6a3|OK  |   8.6MiB/s|data/audio/clips/bbc/07058029.wav.zip
+11bf76|OK  |    55MiB/s|data/audio/clips/bbc/07058030.wav.zip
+f7875e|OK  |    12MiB/s|data/audio/clips/bbc/07054076.wav.zip
+313028|OK  |    17MiB/s|data/audio/clips/bbc/07058129.wav.zip
+f172d9|OK  |    14MiB/s|data/audio/clips/bbc/07071068.wav.zip
+a206e7|OK  |    50MiB/s|data/audio/clips/bbc/07045056.wav.zip
+8e0461|OK  |    16MiB/s|data/audio/clips/bbc/07054077.wav.zip
+e2b9f8|OK  |    14MiB/s|data/audio/clips/bbc/07016314.wav.zip
+9c31c1|OK  |    26MiB/s|data/audio/clips/bbc/07032079.wav.zip
+71ba6d|OK  |    11MiB/s|data/audio/clips/bbc/07070027.wav.zip
+b6338f|OK  |    43MiB/s|data/audio/clips/bbc/07016316.wav.zip
+2ad920|OK  |    47MiB/s|data/audio/clips/bbc/07062105.wav.zip
+d0737f|OK  |    26MiB/s|data/audio/clips/bbc/07032080.wav.zip
+4e2e30|OK  |   7.5MiB/s|data/audio/clips/bbc/07032237.wav.zip
+f2a368|OK  |    25MiB/s|data/audio/clips/bbc/07062106.wav.zip
+b886d7|OK  |   9.0MiB/s|data/audio/clips/bbc/07013146.wav.zip
+3c8174|OK  |    11MiB/s|data/audio/clips/bbc/07013149.wav.zip
+9c3165|OK  |   9.5MiB/s|data/audio/clips/bbc/07013150.wav.zip
+46e0dc|OK  |    13MiB/s|data/audio/clips/bbc/07026141.wav.zip
+5d293b|OK  |    21MiB/s|data/audio/clips/bbc/07013148.wav.zip
+06a180|OK  |    20MiB/s|data/audio/clips/bbc/07026190.wav.zip
+35cc0f|OK  |   4.2MiB/s|data/audio/clips/bbc/07012039.wav.zip
+66997f|OK  |   4.3MiB/s|data/audio/clips/bbc/07026193.wav.zip
+4396a7|OK  |    12MiB/s|data/audio/clips/bbc/07012042.wav.zip
+e35433|OK  |   6.9MiB/s|data/audio/clips/bbc/07026156.wav.zip
+ab4dfe|OK  |   9.1MiB/s|data/audio/clips/bbc/07001179.wav.zip
+10ec28|OK  |   5.6MiB/s|data/audio/clips/bbc/07026201.wav.zip
+b64635|OK  |    14MiB/s|data/audio/clips/bbc/07026202.wav.zip
+0c9d0e|OK  |   9.2MiB/s|data/audio/clips/bbc/07026186.wav.zip
+195888|OK  |   5.4MiB/s|data/audio/clips/bbc/07022511.wav.zip
+7d9d41|OK  |   6.1MiB/s|data/audio/clips/bbc/07022512.wav.zip
+052e43|OK  |   8.5MiB/s|data/audio/clips/bbc/07065136.wav.zip
+77ea46|OK  |    13MiB/s|data/audio/clips/bbc/07065137.wav.zip
+33fa8f|OK  |    10MiB/s|data/audio/clips/bbc/07007022.wav.zip
+39d1de|OK  |    16MiB/s|data/audio/clips/bbc/07058007.wav.zip
+89cb4c|OK  |    13MiB/s|data/audio/clips/bbc/07039214.wav.zip
+b74555|OK  |   8.6MiB/s|data/audio/clips/bbc/07065138.wav.zip
+6244a6|OK  |    10MiB/s|data/audio/clips/bbc/07058036.wav.zip
+b2ff4b|OK  |    22MiB/s|data/audio/clips/bbc/NHU05016156.wav.zip
+62626c|OK  |    18MiB/s|data/audio/clips/bbc/07022339.wav.zip
+42cb46|OK  |    13MiB/s|data/audio/clips/bbc/NHU05016140.wav.zip
+836762|OK  |   6.8MiB/s|data/audio/clips/bbc/NHU05016137.wav.zip
+c215f7|OK  |   9.3MiB/s|data/audio/clips/bbc/NHU05007012.wav.zip
+bc7db8|OK  |    13MiB/s|data/audio/clips/bbc/NHU05016141.wav.zip
+9a8820|OK  |    50MiB/s|data/audio/clips/bbc/NHU05016153.wav.zip
+09d22d|OK  |    17MiB/s|data/audio/clips/bbc/NHU05016152.wav.zip
+6bd0ea|OK  |    20MiB/s|data/audio/clips/bbc/NHU05016157.wav.zip
+72867d|OK  |    22MiB/s|data/audio/clips/bbc/NHU05016139.wav.zip
+702d9b|OK  |    11MiB/s|data/audio/clips/bbc/NHU05016155.wav.zip
+2188fb|OK  |    86MiB/s|data/audio/clips/bbc/07027182.wav.zip
+fc4e37|OK  |   6.0MiB/s|data/audio/clips/bbc/07045055.wav.zip
+010b01|OK  |   7.3MiB/s|data/audio/clips/bbc/07042148.wav.zip
+bc1b77|OK  |   6.7MiB/s|data/audio/clips/bbc/07045048.wav.zip
+f97f58|OK  |   6.9MiB/s|data/audio/clips/bbc/07031024.wav.zip
+1dcf3f|OK  |    17MiB/s|data/audio/clips/bbc/07013069.wav.zip
+c1efd9|OK  |    24MiB/s|data/audio/clips/bbc/07045047.wav.zip
+60835b|OK  |    11MiB/s|data/audio/clips/bbc/07042146.wav.zip
+c060e0|OK  |    21MiB/s|data/audio/clips/bbc/07045049.wav.zip
+9be818|OK  |   7.3MiB/s|data/audio/clips/bbc/07055027.wav.zip
+6c4bf9|OK  |   4.3MiB/s|data/audio/clips/bbc/07047188.wav.zip
+42457c|OK  |   7.1MiB/s|data/audio/clips/bbc/07026157.wav.zip
+124261|OK  |   7.9MiB/s|data/audio/clips/bbc/07023100.wav.zip
+a5341a|OK  |    10MiB/s|data/audio/clips/bbc/07026158.wav.zip
+0e2777|OK  |    11MiB/s|data/audio/clips/bbc/07027117.wav.zip
+f09260|OK  |    31MiB/s|data/audio/clips/bbc/07055169.wav.zip
+a684ee|OK  |    10MiB/s|data/audio/clips/bbc/07055172.wav.zip
+bf3fe4|OK  |    15MiB/s|data/audio/clips/bbc/07065160.wav.zip
+075bcc|OK  |   8.0MiB/s|data/audio/clips/bbc/07045084.wav.zip
+54bf4b|OK  |   7.5MiB/s|data/audio/clips/bbc/07027118.wav.zip
+278a0c|OK  |    27MiB/s|data/audio/clips/bbc/07062022.wav.zip
+ac1f2a|OK  |    45MiB/s|data/audio/clips/bbc/07062021.wav.zip
+a69dc9|OK  |    16MiB/s|data/audio/clips/bbc/NHU05010078.wav.zip
+102d9e|OK  |    25MiB/s|data/audio/clips/bbc/NHU05038011.wav.zip
+
+Status Legend:
+(OK):download completed.
+2342 clips for 176 concepts
+Joining the FSD50K zip parts into one file (a few minutes)...
+  FSD50K: 1540 clips unpacked
+Downloading BBC clips...
+Manifest: 2342 clips for 176 concepts -> data/audio/manifest.csv
+        concepts  clips
+source                 
+bbc           89    602
+esc50         10    200
+fsd50k        77   1540
+You can delete the FSD50K zip parts now if you want (about 37 GB): data/audio/fsd50k/FSD50K.dev_audio.*

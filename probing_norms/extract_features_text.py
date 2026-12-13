@@ -97,13 +97,22 @@ BASE_HF_MODELS = {
 }
 
 
+def parse_layer_range(layer):
+    """"layers-9-to-18" -> slice(9, 19), the same as the hand-written entries."""
+    _, a, _, b = layer.split("-")
+    return slice(int(a), int(b) + 1)
+
+
 class HFModel:
-    def __init__(self, model_type, model_id, layer, seq_pooling="mean", prepend_space=False):
+    def __init__(self, model_type, model_id, layer, seq_pooling="mean", prepend_space=False, dtype=None):
         self.base_model = BASE_HF_MODELS[model_type]()
         self.device = "cuda"
 
         model_class = self.base_model.model_class
-        self.model = model_class.from_pretrained(model_id)
+        if dtype is None:
+            self.model = model_class.from_pretrained(model_id)
+        else:
+            self.model = model_class.from_pretrained(model_id, torch_dtype=dtype)
         self.tokenizer = AutoTokenizer.from_pretrained(model_id)
 
         self.model.eval()
@@ -123,7 +132,10 @@ class HFModel:
             "layers-9-to-18": partial(self.get_embeddings_layer, layers=slice(9, 19)),
             "layers-27-to-36": partial(self.get_embeddings_layer, layers=slice(27, 37)),
         }
-        self.get_embeddings = GET_EMBEDDINGS[layer]
+        if layer in GET_EMBEDDINGS:
+            self.get_embeddings = GET_EMBEDDINGS[layer]
+        else:
+            self.get_embeddings = partial(self.get_embeddings_layer, layers=parse_layer_range(layer))
 
         SEQ_POOLING = {
             "mean": lambda xs: xs.mean(dim=0),
@@ -135,7 +147,7 @@ class HFModel:
     def get_embeddings_layer(self, inp, layers):
         output = self.model(**inp, output_hidden_states=True)
         output = output.hidden_states[layers]
-        output = torch.stack(output, dim=0)
+        output = torch.stack(output, dim=0).float()
         return output.mean(dim=0)
 
     def get_embeddings_first(self, inp):
@@ -158,12 +170,13 @@ class HFModel:
             assert B == 1
             embs = embs[0]
             emb = self.pool_seq(embs)
-            return emb.cpu().numpy()
+            return emb.float().cpu().numpy()
 
 
 class HFModelContextual(HFModel):
-    def __init__(self, model_type, model_id, layer, context_type, seq_pooling="mean"):
-        super().__init__(model_type, model_id, layer, seq_pooling)
+    def __init__(self, model_type, model_id, layer, context_type, seq_pooling="mean", dtype=None, prefix=""):
+        super().__init__(model_type, model_id, layer, seq_pooling, dtype=dtype)
+        self.prefix = prefix  # text put in front of every sentence, e.g. a start token
         self.contexts = self.load_context(context_type)
         self.inflect_engine = inflect.engine()
 
@@ -276,11 +289,18 @@ class HFModelContextual(HFModel):
             self.base_model.get_tokens(word, self.tokenizer) for word in variants
         ]
 
+        prefix_tokens = self.tokenizer.encode(self.prefix) if self.prefix else []
+        n_pre = len(prefix_tokens)
+
         def get_emb(sentence):
+            sentence = self.prefix + sentence
             tokens_sentence = self.tokenizer.encode(sentence)
-            result = self.find_location(tokens_variants, tokens_sentence)
+            # the prefix must stay the same tokens; look for the concept only after it
+            assert tokens_sentence[:n_pre] == prefix_tokens, tokens_sentence[: n_pre + 2]
+            result = self.find_location(tokens_variants, tokens_sentence[n_pre:])
             if result is not None:
                 s, e = result["range"]
+                s, e = s + n_pre, e + n_pre
                 input_ids = self.tokenizer(sentence, return_tensors="pt")
                 input_ids = input_ids.to(self.device)
                 sentence_embeddings = self.get_embeddings(input_ids)
@@ -293,7 +313,7 @@ class HFModelContextual(HFModel):
                 # assert self.tokenizer.decode(tokens_sentence[s:e]) in variants
                 embs = sentence_embeddings[0, s:e]
                 emb = self.pool_seq(embs)
-                emb = emb.cpu().numpy()
+                emb = emb.float().cpu().numpy()
                 return emb
             else:
                 return None
@@ -401,10 +421,41 @@ class Numberbatch:
 
 
 
+class Vice:
+    """VICE human-similarity embedding for the 1,854 THINGS concepts (42 dimensions).
+
+    Added by our team (not in the paper). Each concept's row is looked up by its
+    name in data/concepts-things.txt, so the row order in the file does not matter.
+    """
+
+    def __init__(self, path="data/vice/vice_embedding_1854x42.csv"):
+        self.vectors = pd.read_csv(path, index_col=0)
+        self.dim = self.vectors.shape[1]
+
+    def __call__(self, text, word_id, **_):
+        return self.vectors.loc[word_id].values
+
+
 class CLIP:
     def __init__(self) -> None:
         model_id = "openai/clip-vit-large-patch14"
         self.model = CLIPModel.from_pretrained(model_id).eval()
+        self.tokenizer = AutoTokenizer.from_pretrained(model_id)
+        self.dim = self.model.config.projection_dim
+
+    def __call__(self, text, **_):
+        with torch.no_grad():
+            inputs = self.tokenizer(text, return_tensors="pt")
+            output = self.model.get_text_features(**inputs)
+            return output[0].cpu().numpy()
+
+
+class CLAP:
+    """CLAP text encoder (added by our team). Embeds the concept word, like the CLIP text baseline."""
+
+    def __init__(self, model_id="laion/clap-htsat-unfused"):
+        from transformers import ClapModel
+        self.model = ClapModel.from_pretrained(model_id).eval()
         self.tokenizer = AutoTokenizer.from_pretrained(model_id)
         self.dim = self.model.config.projection_dim
 
@@ -420,6 +471,7 @@ FEATURE_EXTRACTORS = {
     "glove-6b-300d": partial(Glove, n_tokens="6B"),
     "glove-840b-300d": partial(Glove, n_tokens="840B"),
     "numberbatch": Numberbatch,
+    "vice": Vice,
     "clip": CLIP,
     "gemma-2b": partial(
         HFModel,
@@ -584,6 +636,153 @@ FEATURE_EXTRACTORS = {
         context_type="gpt4o_concept_context_sentences_v2",
         seq_pooling="last",
     ),
+    # Added by our team (December models)
+    "qwen2.5-0.5b-contextual-50c-layers-9-to-16-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-0.5B",
+        layer="layers-9-to-16",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+    ),
+    "qwen2.5-1.5b-contextual-50c-layers-10-to-18-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-1.5B",
+        layer="layers-10-to-18",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+    ),
+    "qwen2.5-3b-contextual-50c-layers-13-to-24-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-3B",
+        layer="layers-13-to-24",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+    ),
+    "qwen2.5-7b-contextual-50c-layers-10-to-18-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-7B",
+        layer="layers-10-to-18",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+    ),
+    "qwen2.5-3b-contextual-50-layers-13-to-24-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-3B",
+        layer="layers-13-to-24",
+        context_type="gpt4o_50_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+    ),
+    "qwen2.5-0.5b-contextual-50c-start-layers-9-to-16-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-0.5B",
+        layer="layers-9-to-16",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="<|endoftext|>",
+    ),
+    "qwen2.5-1.5b-contextual-50c-start-layers-10-to-18-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-1.5B",
+        layer="layers-10-to-18",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="<|endoftext|>",
+    ),
+    "qwen2.5-3b-contextual-50c-start-layers-13-to-24-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-3B",
+        layer="layers-13-to-24",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="<|endoftext|>",
+    ),
+    "qwen2.5-7b-contextual-50c-start-layers-10-to-18-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-7B",
+        layer="layers-10-to-18",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="<|endoftext|>",
+    ),
+    "qwen2.5-3b-contextual-50-start-layers-13-to-24-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-3B",
+        layer="layers-13-to-24",
+        context_type="gpt4o_50_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="<|endoftext|>",
+    ),
+    "qwen2.5-0.5b-contextual-50c-prefix-layers-9-to-16-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-0.5B",
+        layer="layers-9-to-16",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="Here is a sentence:\n",
+    ),
+    "qwen2.5-1.5b-contextual-50c-prefix-layers-10-to-18-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-1.5B",
+        layer="layers-10-to-18",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="Here is a sentence:\n",
+    ),
+    "qwen2.5-3b-contextual-50c-prefix-layers-13-to-24-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-3B",
+        layer="layers-13-to-24",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="Here is a sentence:\n",
+    ),
+    "qwen2.5-7b-contextual-50c-prefix-layers-10-to-18-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-7B",
+        layer="layers-10-to-18",
+        context_type="gpt4o_50_constrained_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="Here is a sentence:\n",
+    ),
+    "qwen2.5-3b-contextual-50-prefix-layers-13-to-24-seq-last": partial(
+        HFModelContextual,
+        model_type="qwen",
+        model_id="Qwen/Qwen2.5-3B",
+        layer="layers-13-to-24",
+        context_type="gpt4o_50_concept_context_sentences_v2",
+        seq_pooling="last",
+        dtype=torch.bfloat16,
+        prefix="Here is a sentence:\n",
+    ),
+    "clap-text": CLAP,
 }
 
 MAPPING_TYPES = ["word", "word-and-category"]

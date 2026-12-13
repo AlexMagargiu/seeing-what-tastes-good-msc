@@ -1,0 +1,21 @@
+video model,image model,type,n attributes,video F1 selectivity,image F1 selectivity,video minus image,motion vs other (Mann-Whitney p)
+VideoMAE-L (still clips),ViT-MAE-L,encyclopaedic,48,32.99,36.16,-3.17,
+VideoMAE-L (still clips),ViT-MAE-L,function,55,26.3,29.44,-3.14,
+VideoMAE-L (still clips),ViT-MAE-L,smell,1,9.25,10.14,-0.89,
+VideoMAE-L (still clips),ViT-MAE-L,sound,6,18.89,26.25,-7.36,
+VideoMAE-L (still clips),ViT-MAE-L,tactile,12,26.44,30.14,-3.7,
+VideoMAE-L (still clips),ViT-MAE-L,taste,3,39.5,47.2,-7.7,
+VideoMAE-L (still clips),ViT-MAE-L,taxonomic,29,36.23,39.68,-3.46,
+VideoMAE-L (still clips),ViT-MAE-L,visual-colour,17,24.84,25.62,-0.78,
+VideoMAE-L (still clips),ViT-MAE-L,visual-form_and_surface,92,34.01,37.91,-3.9,
+VideoMAE-L (still clips),ViT-MAE-L,visual-motion,14,42.11,47.58,-5.47,0.9736
+V-JEPA 2-L (still clips),DINOv2-L,encyclopaedic,48,35.02,44.93,-9.91,
+V-JEPA 2-L (still clips),DINOv2-L,function,55,29.75,39.74,-9.99,
+V-JEPA 2-L (still clips),DINOv2-L,smell,1,12.25,19.38,-7.13,
+V-JEPA 2-L (still clips),DINOv2-L,sound,6,28.39,39.55,-11.16,
+V-JEPA 2-L (still clips),DINOv2-L,tactile,12,29.64,37.01,-7.37,
+V-JEPA 2-L (still clips),DINOv2-L,taste,3,41.75,54.55,-12.79,
+V-JEPA 2-L (still clips),DINOv2-L,taxonomic,29,43.05,53.52,-10.47,
+V-JEPA 2-L (still clips),DINOv2-L,visual-colour,17,25.13,28.15,-3.02,
+V-JEPA 2-L (still clips),DINOv2-L,visual-form_and_surface,92,38.84,46.66,-7.82,
+V-JEPA 2-L (still clips),DINOv2-L,visual-motion,14,48.03,56.03,-8.0,0.3577

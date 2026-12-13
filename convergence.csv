@@ -1,0 +1,25 @@
+model,group,F1 selectivity,mean RSA with the other models,RSA with VICE
+SigLIP2,image + text,50.154,0.441,0.437
+SigLIP,image + text,50.118,0.416,0.433
+Gemma-2B,text,49.802,0.349,0.385
+MetaCLIP-H,image + text,49.445,0.328,0.468
+Qwen2.5-7B,text,49.159,0.375,0.4
+AIMv2-L,image + text,48.96,0.423,0.403
+CLIP (image),image + text,48.404,0.375,0.517
+Qwen2.5-3B,text,47.495,0.369,0.377
+Swin-V2,"image, class labels",46.909,0.375,0.472
+Qwen2.5-1.5B,text,46.532,0.372,0.379
+ConvNeXt-L,"image, class labels",46.309,0.364,0.495
+DINOv3-L (CLS + patches),"image, no text",45.753,0.447,0.493
+WebSSL-DINO 1B,"image, no text",45.416,0.382,0.334
+DINOv2-g,"image, no text",45.064,0.437,0.401
+DINOv2-L,"image, no text",44.454,0.486,0.573
+Numberbatch 19.08,text,44.11,0.322,0.426
+DINOv2-B,"image, no text",44.068,0.479,0.582
+Qwen2.5-0.5B,text,41.767,0.322,0.326
+DINOv2-S,"image, no text",41.491,0.479,0.59
+GloVe 840B,text,39.111,0.256,0.36
+V-JEPA 2-L (still clips),video,35.745,0.323,0.345
+ViT-MAE-L,"image, no text",35.257,0.167,0.133
+VideoMAE-L (still clips),video,31.697,0.327,0.292
+CLAP (text),audio-text,17.951,0.056,0.092

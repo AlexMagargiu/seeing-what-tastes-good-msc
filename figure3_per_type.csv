@@ -1,0 +1,11 @@
+type,Gemma-2B,SigLIP,DINOv2-L,n
+encyclopaedic,51.4,52.2,44.9,48
+function,51.5,47.9,39.7,55
+smell,28.2,33.8,19.4,1
+sound,50.6,46.3,39.5,6
+tactile,45.3,43.4,37.0,12
+taste,60.5,57.5,54.5,3
+taxonomic,58.5,60.0,53.5,29
+visual-colour,31.5,35.8,28.1,17
+visual-form_and_surface,47.8,49.7,46.7,92
+visual-motion,57.8,58.0,56.0,14

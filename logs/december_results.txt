@@ -1,0 +1,14 @@
+dino-v2-small & 41.5 & 0.94
+dino-v2-base & 44.1 & 0.80
+aimv2-large & 49.0 & 0.72
+convnext-large-in22k & 46.3 & 0.74
+siglip2-so400m-224 & 50.2 & 0.71
+metaclip-h14 & 49.4 & 0.73
+webssl-dino1b & 45.4 & 0.81
+dino-v2-giant & 45.1 & 0.78
+clap-text-word & 18.0 & 1.28
+qwen2.5-0.5b-contextual-50c-layers-9-to-16-seq-last-word & 41.3 & 0.87
+qwen2.5-1.5b-contextual-50c-layers-10-to-18-seq-last-word & 45.6 & 0.80
+qwen2.5-3b-contextual-50c-layers-13-to-24-seq-last-word & 47.1 & 0.77
+qwen2.5-7b-contextual-50c-layers-10-to-18-seq-last-word & 43.2 & 0.78
+qwen2.5-3b-contextual-50-layers-13-to-24-seq-last-word & 47.4 & 0.76

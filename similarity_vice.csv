@@ -1,0 +1,26 @@
+model,group,RSA,Linear CKA,Mutual 10-NN,F1 selectivity
+DINOv2-S,"image, no text",0.59,0.676,0.244,41.491
+DINOv2-B,"image, no text",0.582,0.678,0.239,44.068
+DINOv2-L,"image, no text",0.573,0.688,0.231,44.454
+CLIP (image),image + text,0.517,0.729,0.242,48.404
+ConvNeXt-L,"image, class labels",0.495,0.591,0.26,46.309
+DINOv3-L (CLS + patches),"image, no text",0.493,0.634,0.226,45.753
+Swin-V2,"image, class labels",0.472,0.545,0.266,46.909
+MetaCLIP-H,image + text,0.468,0.723,0.243,49.445
+SigLIP2,image + text,0.437,0.642,0.238,50.154
+SigLIP,image + text,0.433,0.674,0.225,50.118
+Numberbatch 19.08,text,0.426,0.537,0.189,44.11
+AIMv2-L,image + text,0.403,0.665,0.215,48.96
+DINOv2-g,"image, no text",0.401,0.671,0.215,45.064
+Qwen2.5-7B,text,0.4,0.518,0.162,49.159
+Gemma-2B,text,0.385,0.557,0.173,49.802
+Qwen2.5-1.5B,text,0.379,0.511,0.163,46.532
+Qwen2.5-3B,text,0.377,0.512,0.162,47.495
+GloVe 840B,text,0.36,0.548,0.156,39.111
+V-JEPA 2-L (still clips),video,0.345,0.493,0.165,35.745
+WebSSL-DINO 1B,"image, no text",0.334,0.64,0.207,45.416
+Qwen2.5-0.5B,text,0.326,0.486,0.145,41.767
+VideoMAE-L (still clips),video,0.292,0.366,0.117,31.697
+ViT-MAE-L,"image, no text",0.133,0.104,0.07,35.257
+CLAP (text),audio-text,0.092,0.22,0.057,17.951
+Random (control),control,0.001,0.033,0.006,

@@ -1,0 +1,57 @@
+audio space,other space,group,RSA,Linear CKA,Mutual 10-NN
+CLAP (audio),Human (VICE),human,0.213,0.408,0.276
+CLAP (audio),Numberbatch 19.08,text,0.192,0.456,0.301
+CLAP (audio),GloVe 840B,text,0.23,0.433,0.272
+CLAP (audio),Gemma-2B,text,0.186,0.446,0.276
+CLAP (audio),Qwen2.5-0.5B,text,0.215,0.41,0.253
+CLAP (audio),Qwen2.5-1.5B,text,0.211,0.436,0.276
+CLAP (audio),Qwen2.5-3B,text,0.199,0.436,0.262
+CLAP (audio),Qwen2.5-7B,text,0.208,0.442,0.265
+CLAP (audio),CLAP (text),audio-text,0.308,0.421,0.289
+CLAP (audio),ViT-MAE-L,"image, no text",0.063,0.062,0.13
+CLAP (audio),DINOv2-S,"image, no text",0.203,0.464,0.281
+CLAP (audio),DINOv2-B,"image, no text",0.207,0.466,0.28
+CLAP (audio),DINOv2-L,"image, no text",0.235,0.462,0.277
+CLAP (audio),DINOv2-g,"image, no text",0.218,0.456,0.248
+CLAP (audio),WebSSL-DINO 1B,"image, no text",0.184,0.464,0.251
+CLAP (audio),DINOv3-L (CLS + patches),"image, no text",0.22,0.447,0.275
+CLAP (audio),Swin-V2,"image, class labels",0.172,0.445,0.296
+CLAP (audio),ConvNeXt-L,"image, class labels",0.168,0.463,0.297
+CLAP (audio),CLIP (image),image + text,0.213,0.475,0.293
+CLAP (audio),MetaCLIP-H,image + text,0.212,0.484,0.304
+CLAP (audio),SigLIP,image + text,0.128,0.478,0.277
+CLAP (audio),SigLIP2,image + text,0.151,0.473,0.305
+CLAP (audio),AIMv2-L,image + text,0.118,0.464,0.266
+CLAP (audio),VideoMAE-L (still clips),video,0.134,0.267,0.198
+CLAP (audio),V-JEPA 2-L (still clips),video,-0.039,0.349,0.184
+CLAP (audio),Random (control),control,0.001,0.254,0.051
+CLAP (audio),Clip source (control),control,0.578,0.659,0.102
+CLAP (audio),AST (AudioSet),audio,0.302,0.65,0.524
+AST (AudioSet),Human (VICE),human,0.406,0.551,0.273
+AST (AudioSet),Numberbatch 19.08,text,0.309,0.587,0.315
+AST (AudioSet),GloVe 840B,text,0.322,0.557,0.287
+AST (AudioSet),Gemma-2B,text,0.251,0.594,0.281
+AST (AudioSet),Qwen2.5-0.5B,text,0.166,0.541,0.273
+AST (AudioSet),Qwen2.5-1.5B,text,0.218,0.567,0.285
+AST (AudioSet),Qwen2.5-3B,text,0.233,0.566,0.277
+AST (AudioSet),Qwen2.5-7B,text,0.294,0.58,0.27
+AST (AudioSet),CLAP (text),audio-text,0.24,0.499,0.293
+AST (AudioSet),ViT-MAE-L,"image, no text",0.046,0.08,0.122
+AST (AudioSet),DINOv2-S,"image, no text",0.367,0.585,0.272
+AST (AudioSet),DINOv2-B,"image, no text",0.374,0.586,0.272
+AST (AudioSet),DINOv2-L,"image, no text",0.365,0.591,0.264
+AST (AudioSet),DINOv2-g,"image, no text",0.21,0.586,0.239
+AST (AudioSet),WebSSL-DINO 1B,"image, no text",0.228,0.6,0.242
+AST (AudioSet),DINOv3-L (CLS + patches),"image, no text",0.19,0.56,0.264
+AST (AudioSet),Swin-V2,"image, class labels",0.319,0.559,0.284
+AST (AudioSet),ConvNeXt-L,"image, class labels",0.324,0.587,0.295
+AST (AudioSet),CLIP (image),image + text,0.373,0.621,0.298
+AST (AudioSet),MetaCLIP-H,image + text,0.413,0.628,0.298
+AST (AudioSet),SigLIP,image + text,0.359,0.621,0.277
+AST (AudioSet),SigLIP2,image + text,0.362,0.611,0.282
+AST (AudioSet),AIMv2-L,image + text,0.329,0.602,0.261
+AST (AudioSet),VideoMAE-L (still clips),video,0.13,0.318,0.195
+AST (AudioSet),V-JEPA 2-L (still clips),video,0.25,0.462,0.179
+AST (AudioSet),Random (control),control,0.008,0.317,0.052
+AST (AudioSet),Clip source (control),control,0.202,0.265,0.077
+AST (AudioSet),CLAP (audio),audio,0.302,0.65,0.524
